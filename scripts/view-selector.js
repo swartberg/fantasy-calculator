@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             // Game list is only used by the Games view
             gameSelector.style.display =
-                activeView === "game" ? "flex" : "none";
+                activeView === "game" ? "" : "none";
 
         });
 

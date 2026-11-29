@@ -1,22 +1,22 @@
-import { fetchAndUpdate } from "./api-stats.js?v=29";
+import { fetchAndUpdate } from "./api-stats.js?v=30";
 
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=29";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=30";
 
-import { gameSelect } from "./game-selector.js?v=29";
+import { gameSelect } from "./game-selector.js?v=30";
 
-import { setupPlayerSearch } from "./player-search.js?v=29";
+import { setupPlayerSearch } from "./player-search.js?v=30";
 
-import { setupPlayerProfile } from "./player-profile.js?v=29";
+import { setupPlayerProfile } from "./player-profile.js?v=30";
 
-import { setupTopPlayers } from "./top-players.js?v=29";
+import { setupTopPlayers } from "./top-players.js?v=30";
 
-import { setupSeasonOverview } from "./season-overview.js?v=29";
+import { setupSeasonOverview } from "./season-overview.js?v=30";
 
-import { setupBackup } from "./backup.js?v=29";
+import { setupBackup } from "./backup.js?v=30";
 
-import { setupInjuries } from "./injuries.js?v=29";
+import { setupInjuries } from "./injuries.js?v=30";
 
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=29";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=30";
 
 
 
@@ -54,7 +54,7 @@ import {
 
     MAX_BENCH
 
-} from "./my-team.js?v=29";
+} from "./my-team.js?v=30";
 
 
 
@@ -65,6 +65,9 @@ let updateLoop = null;
 let myTeamUpdateLoop = null;
 
 
+
+// Game whose stats are on screen (to tell a live refresh from a new game)
+let lastStatsGame = null;
 
 let statsContainer = null;
 
@@ -515,9 +518,42 @@ async function getStats(gameCode) {
 
 
 
-    homeContainer.innerHTML = "";
+    /*
+        Live games re-render every few seconds. Only a newly
+        opened game pops its rows in; on a refresh, the FPTS
+        that changed flash instead.
+    */
+    const refreshing = lastStatsGame === gameCode;
 
+    lastStatsGame = gameCode;
+
+    const previousFpts = new Map(
+        refreshing
+            ? [...statsContainer.querySelectorAll(".player-tab")].map(row => [
+                row.dataset.playerId,
+                row.querySelector(".js-fpts")?.textContent.trim()
+            ])
+            : []
+    );
+
+    statsContainer.classList.toggle("is-refreshing", refreshing);
+
+    homeContainer.innerHTML = "";
     awayContainer.innerHTML = "";
+
+    if (refreshing) {
+        // Rows are rendered synchronously below; compare once they're in
+        requestAnimationFrame(() => {
+            statsContainer.querySelectorAll(".player-tab").forEach(row => {
+                const fpts = row.querySelector(".js-fpts");
+                const before = previousFpts.get(row.dataset.playerId);
+
+                if (fpts && before !== undefined && fpts.textContent.trim() !== before) {
+                    fpts.classList.add("is-changed");
+                }
+            });
+        });
+    }
 
 
 
@@ -1740,7 +1776,22 @@ function renderMyTeamHTML(
 
 
 
-        <div class="my-team-section">
+        <!-- Starters and bench are side-by-side panels: tap a button or swipe -->
+        <div class="swipe-group my-team-swipe js-swipe-group" data-swipe-key="my-team">
+
+        <div class="swipe-tabs" role="tablist">
+            <button class="swipe-tab js-swipe-tab" type="button" role="tab">
+                Starters <span class="swipe-tab-count">${starters.length}/5</span>
+            </button>
+
+            <button class="swipe-tab js-swipe-tab" type="button" role="tab">
+                Bench <span class="swipe-tab-count">${sixthMan.length + bench.length}/5</span>
+            </button>
+        </div>
+
+        <div class="swipe-panes js-swipe-panes">
+
+        <div class="swipe-pane my-team-section">
 
             <div class="my-team-section-title">
 
@@ -1761,7 +1812,7 @@ function renderMyTeamHTML(
 
 
 
-        <div class="my-team-section my-team-bench-section">
+        <div class="swipe-pane my-team-section my-team-bench-section">
 
             <div class="my-team-section-title">
 
@@ -1823,13 +1874,18 @@ function renderMyTeamHTML(
 
         </div>
 
+        </div>
+        </div>
+
+
+
 
 
         <div class="my-team-total">
 
             <span>TOTAL</span>
 
-            <strong class="js-my-team-total">${formatFantasyPoints(totalPoints)}</strong>
+            <strong class="js-my-team-total" data-count-to="${totalPoints}" data-count-key="my-team-total">${formatFantasyPoints(totalPoints)}</strong>
 
         </div>
 

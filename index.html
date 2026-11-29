@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="styles.css?v=29">
+    <link rel="stylesheet" href="styles.css?v=30">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Unbounded:wght@400..900&display=swap"
         rel="stylesheet"
     >
 
@@ -227,7 +227,20 @@
             <!-- SELECTED GAME VIEW -->
             <div class="view-container js-view-game">
 
-                <div class="stats-container">
+                <!-- On phones the two teams are swipe panels -->
+                <div class="swipe-group stats-swipe js-swipe-group" data-swipe-key="stats">
+
+                <div class="swipe-tabs stats-tabs" role="tablist">
+                    <button class="swipe-tab js-swipe-tab" type="button" role="tab">
+                        <span class="js-home-tab-name">Home</span>
+                    </button>
+
+                    <button class="swipe-tab js-swipe-tab" type="button" role="tab">
+                        <span class="js-away-tab-name">Away</span>
+                    </button>
+                </div>
+
+                <div class="stats-container swipe-panes js-swipe-panes">
 
                     <!-- HOME TEAM -->
                     <div class="home-column">
@@ -253,6 +266,8 @@
                         </div>
 
                     </div>
+
+                </div>
 
                 </div>
 
@@ -311,6 +326,35 @@
                 </div>
 
 
+                <!-- EDIT THE REAL TEAM -->
+                <a
+                    class="external-team-link js-external-link"
+                    href="https://fantasy.basketnews.com/lt"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <span class="external-team-link-text">
+                        <strong>Edit team in BasketNews Fantasy</strong>
+                        <small>fantasy.basketnews.com</small>
+                    </span>
+
+                    <svg
+                        class="external-team-link-icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.4"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M14 4h6v6"></path>
+                        <path d="M20 4l-9 9"></path>
+                        <path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path>
+                    </svg>
+                </a>
+
+
                 <!-- SEASON OVERVIEW (filled by season-overview.js) -->
                 <div class="season-overview js-season-overview"></div>
 
@@ -357,12 +401,17 @@
     <!-- JAVASCRIPT -->
     <script
         type="module"
-        src="scripts/dom.js?v=29"
+        src="scripts/dom.js?v=30"
     ></script>
 
     <script
         type="module"
-        src="scripts/view-selector.js?v=29"
+        src="scripts/view-selector.js?v=30"
+    ></script>
+
+    <script
+        type="module"
+        src="scripts/ui-setup.js?v=30"
     ></script>
 
 </body>

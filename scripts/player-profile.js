@@ -1,8 +1,6 @@
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=29";
-import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=29";
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=29";
-
-const RECENT_GAMES = 5;
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=30";
+import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=30";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=30";
 
 let modal = null;
 
@@ -114,6 +112,13 @@ async function openPlayerProfile(player, round) {
 
         ${renderStats(playerGames, round)}
     `;
+
+    // Start at the latest game (the right end of the row)
+    const gamesRow = content.querySelector(".js-profile-games");
+
+    if (gamesRow) {
+        gamesRow.scrollLeft = gamesRow.scrollWidth;
+    }
 
     loadPlayerPhoto(content.querySelector(".player-profile-photo"), player.name, "player-profile-photo-img");
 }
@@ -245,49 +250,47 @@ function renderStats(playerGames, round) {
         ? playerGames.reduce((total, game) => total + game.fpts, 0) / played
         : null;
 
-    const recent = playerGames.slice(0, RECENT_GAMES);
+    // Bars are scaled to the player's best game of the season
+    const best = Math.max(1, ...playerGames.map(game => game.fpts));
 
-    // Bars are scaled to the best of the recent games
-    const best = Math.max(1, ...recent.map(game => game.fpts));
+    // Oldest on the left, so the row reads like a timeline
+    const games = [...playerGames].reverse();
 
-    const slots = Array.from({ length: RECENT_GAMES }, (_, index) => {
-        const game = recent[index];
+    const row = games.length
+        ? games.map((game, index) => {
+            const height = Math.max(0, game.fpts) / best * 100;
 
-        if (!game) {
+            // The latest games (on screen first) animate first
+            const order = games.length - 1 - index;
+
             return `
-                <div class="player-profile-game is-empty">
-                    <span class="player-profile-game-fpts">–</span>
+                <div class="player-profile-game ${game.live ? "is-live" : ""}" style="--n: ${Math.min(order, 8)}">
+                    <div class="player-profile-bar">
+                        <div
+                            class="player-profile-bar-fill ${game.fpts < 0 ? "is-negative" : ""}"
+                            style="height: ${height}%"
+                        ></div>
+                    </div>
+
+                    <span class="player-profile-game-fpts ${getGameClass(game.fpts, average)}">${formatFantasyPoints(game.fpts)}</span>
+
+                    <span class="player-profile-game-info">
+                        ${game.live ? "LIVE" : `R${game.round}`}
+                    </span>
+
+                    <span class="player-profile-game-opponent">
+                        ${TEAM_ABB[game.opponent] || game.opponent || ""}
+                    </span>
                 </div>
             `;
-        }
-
-        const height = Math.max(0, game.fpts) / best * 100;
-
-        return `
-            <div class="player-profile-game ${game.live ? "is-live" : ""}">
-                <div class="player-profile-bar">
-                    <div
-                        class="player-profile-bar-fill ${game.fpts < 0 ? "is-negative" : ""}"
-                        style="height: ${height}%"
-                    ></div>
-                </div>
-
-                <span class="player-profile-game-fpts ${getGameClass(game.fpts, average)}">${formatFantasyPoints(game.fpts)}</span>
-
-                <span class="player-profile-game-info">
-                    ${game.live ? "LIVE" : `R${game.round}`}
-                    ·
-                    ${TEAM_ABB[game.opponent] || game.opponent || ""}
-                </span>
-            </div>
-        `;
-    }).join("");
+        }).join("")
+        : `<div class="player-profile-no-games">No games played this season yet.</div>`;
 
     return `
         <div class="player-profile-average">
             <span class="player-profile-label">AVG FPTS</span>
 
-            <strong>${average === null ? "–" : formatFantasyPoints(average)}</strong>
+            <strong ${average === null ? "" : `data-count-to="${average}"`}>${average === null ? "–" : formatFantasyPoints(average)}</strong>
 
             <span class="player-profile-sub">
                 ${played} ${played === 1 ? "game" : "games"} · through round ${round}
@@ -295,11 +298,12 @@ function renderStats(playerGames, round) {
         </div>
 
         <div class="player-profile-label player-profile-recent-title">
-            LAST ${RECENT_GAMES} GAMES
+            SEASON GAMES
+            ${played > 4 ? `<span class="player-profile-scroll-hint">swipe ←</span>` : ""}
         </div>
 
-        <div class="player-profile-games">
-            ${slots}
+        <div class="player-profile-games js-profile-games">
+            ${row}
         </div>
     `;
 }

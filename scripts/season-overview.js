@@ -1,5 +1,5 @@
-import { getSavedRounds } from "./my-team.js?v=29";
-import { getMyRoundScore } from "./round-scores.js?v=29";
+import { getSavedRounds } from "./my-team.js?v=30";
+import { getMyRoundScore } from "./round-scores.js?v=30";
 
 // Ignore results of a render that a newer one replaced
 let renderToken = 0;
@@ -105,7 +105,7 @@ async function renderSeasonOverview() {
         <div class="season-summary">
             <div class="season-total">
                 <span class="season-label">TOTAL</span>
-                <strong>${formatPoints(total)}</strong>
+                <strong data-count-to="${total}" data-count-key="season-total">${formatPoints(total)}</strong>
             </div>
 
             <div class="season-stats">

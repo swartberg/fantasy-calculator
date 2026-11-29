@@ -3,7 +3,7 @@
     "appName": "EL Fantasy",
     "webDir": "www",
     "android": {
-        "backgroundColor": "#150b05"
+        "backgroundColor": "#fff6e8"
     },
     "plugins": {
         "CapacitorHttp": {

@@ -1,7 +1,7 @@
-import { TEAM_ABB } from "./teams.js?v=29";
-import { isPlayerSelected, getMyTeam } from "./my-team.js?v=29";
-import { getGameSummaries, getRoundGames } from "./season-games.js?v=29";
-import { getBestLineup, scoreTeam } from "./round-scores.js?v=29";
+import { TEAM_ABB } from "./teams.js?v=30";
+import { isPlayerSelected, getMyTeam } from "./my-team.js?v=30";
+import { getGameSummaries, getRoundGames } from "./season-games.js?v=30";
+import { getBestLineup, scoreTeam } from "./round-scores.js?v=30";
 
 // Role tags for the best possible lineup
 const ROLE_TAGS = {
@@ -213,7 +213,7 @@ function renderBestLineup(best, players, round, liveGames) {
         <div class="best-lineup">
             <div class="best-lineup-main">
                 <span class="best-lineup-label">BEST POSSIBLE LINEUP</span>
-                <strong class="best-lineup-total">${formatFantasyPoints(best.total)}</strong>
+                <strong class="best-lineup-total" data-count-to="${best.total}" data-count-key="best-lineup">${formatFantasyPoints(best.total)}</strong>
                 <span class="best-lineup-note">
                     Top scorer as captain, next five at full points, next four on the bench${liveGames ? " · so far" : ""}
                 </span>

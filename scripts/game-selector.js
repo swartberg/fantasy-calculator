@@ -1,5 +1,5 @@
-import { TEAM_ABB } from "./teams.js?v=29";
-import { findCurrentRound, getGameSummary } from "./season-games.js?v=29";
+import { TEAM_ABB } from "./teams.js?v=30";
+import { findCurrentRound, getGameSummary } from "./season-games.js?v=30";
 
 const ROUND_COUNT = 38;
 
@@ -353,54 +353,44 @@ function renderGames(games, wrapper, loadGame, hasErrors = false) {
         return;
     }
 
-    games.forEach(game => {
+    games.forEach((game, index) => {
         const gameTab = document.createElement("div");
 
         gameTab.className = "game-tab";
 
+        // Staggers the pop-in and the idle float
+        gameTab.style.setProperty("--i", index);
+
         gameTab.dataset.gameCode = game.gameCode;
 
+        // Scoreboard panel: status on top, one row per team
         gameTab.innerHTML = `
-            <div class="team-logo">
+            <div class="game-status">
+                <span class="game-time js-game-status"></span>
+            </div>
+
+            <div class="game-row">
                 <img
-                    class="home-logo"
+                    class="game-logo home-logo"
                     src="images/teams/${game.homeTeam}.svg"
                     alt="${game.homeTeam}"
                 >
+
+                <span class="game-abb home-name">${game.homeTeamAbb}</span>
+
+                <span class="game-score js-home-score"></span>
             </div>
 
-            <div class="game-info">
-                <div class="game-time js-game-status"></div>
-
-                <div class="game-names">
-                    <div class="game-team">
-                        <h2 class="home-name">
-                            ${game.homeTeamAbb}
-                        </h2>
-
-                        <span class="game-score js-home-score"></span>
-                    </div>
-
-                    <h4 class="game-vs">
-                        vs
-                    </h4>
-
-                    <div class="game-team">
-                        <h2 class="away-name">
-                            ${game.awayTeamAbb}
-                        </h2>
-
-                        <span class="game-score js-away-score"></span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="team-logo">
+            <div class="game-row">
                 <img
-                    class="away-logo"
+                    class="game-logo away-logo"
                     src="images/teams/${game.awayTeam}.svg"
                     alt="${game.awayTeam}"
                 >
+
+                <span class="game-abb away-name">${game.awayTeamAbb}</span>
+
+                <span class="game-score js-away-score"></span>
             </div>
         `;
 
@@ -452,11 +442,11 @@ function updateGameTab(gameTab, game) {
             gameStatus = "OT";
         }
         else {
-            gameStatus = `${quarter}Q`;
+            gameStatus = `Q${quarter}`;
         }
     }
     else if (game.isLive === false) {
-        gameStatus = "END";
+        gameStatus = "FINAL";
     }
 
     gameTab.classList.toggle("is-live", game.isLive === true);
@@ -466,8 +456,8 @@ function updateGameTab(gameTab, game) {
     const homeScore = gameTab.querySelector(".js-home-score");
     const awayScore = gameTab.querySelector(".js-away-score");
 
-    homeScore.textContent = game.homeScore;
-    awayScore.textContent = game.awayScore;
+    setScore(homeScore, game.homeScore);
+    setScore(awayScore, game.awayScore);
 
     // Highlight the winner once the game is over
     const finished = game.isLive === false;
@@ -481,6 +471,24 @@ function updateGameTab(gameTab, game) {
         "is-winner",
         finished && game.awayScore > game.homeScore
     );
+}
+
+
+// A score that changes during a live game gives a little bump
+function setScore(element, score) {
+    const before = element.textContent;
+    const after = String(score ?? "");
+
+    element.textContent = after;
+
+    if (before && before !== after) {
+        element.classList.remove("is-bumped");
+
+        // Restart the animation if it's still running
+        void element.offsetWidth;
+
+        element.classList.add("is-bumped");
+    }
 }
 
 
