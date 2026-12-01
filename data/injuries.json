@@ -492,10 +492,10 @@
       "name": "Marcio Santos",
       "teamName": "Kosner Baskonia",
       "team": "BAS",
-      "status": "out",
-      "label": "Out",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 15",
-      "comment": "Out indefinitely (left calf tear)"
+      "comment": "Rejoined training after being out, expected to return in Round 15 (left calf tear)"
     },
     {
       "name": "Tadas Sedekerskis",
@@ -774,34 +774,34 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 15",
-      "comment": "DNP in Rounds 13-14 and in the domestic league (11.22) (calf strain)"
+      "comment": "Could join the team soon (calf strain)"
     },
     {
       "name": "Ethan Thompson",
       "teamName": "Partizan Mozzart Bet",
       "team": "PAR",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Game-time",
       "round": "Round 15",
-      "comment": "DNP in Rounds 12-14 (hip injury). DNP in the domestic league (11.22)"
+      "comment": "Practiced at full strength (hip injury)"
     },
     {
       "name": "Luca Vildoza",
       "teamName": "Partizan Mozzart Bet",
       "team": "PAR",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Game-time",
       "round": "Round 15",
-      "comment": "DNP in Rounds 13-14 and in the domestic league (11.22) (ankle issue)"
+      "comment": "Practiced at full strength (ankle issue)"
     },
     {
       "name": "Derek Willis",
       "teamName": "Partizan Mozzart Bet",
       "team": "PAR",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Game-time",
       "round": "Round 15",
-      "comment": "DNP in Rounds 1-14 (ankle injury). DNP in the domestic league (11.22)"
+      "comment": "Practiced at full strength (ankle injury)"
     },
     {
       "name": "Facundo Campazzo",
@@ -957,5 +957,5 @@
       "comment": "Ruled out for Round 14 (Aggravated previous hamstring injury in Round 6)"
     }
   ],
-  "updatedAt": "2026-12-01T02:23:29.330Z"
+  "updatedAt": "2026-12-01T22:44:51.929Z"
 }
