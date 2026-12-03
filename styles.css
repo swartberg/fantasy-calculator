@@ -3,60 +3,82 @@
 ========================= */
 
 :root {
-    /* Background and surfaces (neobrutalism: off-white paper, white cards) */
-    --bg-start: #fff6e8;
-    --bg-end: #fff6e8;
-    --surface: #ffffff;
-    --surface-hover: #fffdf7;
-    --surface-raised: #ffffff;
+    /* Background and surfaces: one soft blue-grey, shaped by light */
+    --bg-start: #e9eef5;
+    --bg-end: #dfe6ef;
+    --surface: #e6ebf2;
+    --surface-hover: #e9eef5;
+    --surface-raised: #e6ebf2;
 
-    /* Text: main, secondary, inactive */
-    --text: #111111;
-    --text-muted: #3f3a33;
-    --text-faint: #8a8276;
+    /* Text: deep navy, muted slate, faint */
+    --text: #2b3446;
+    --text-muted: #6f7a8d;
+    --text-faint: #a2abba;
 
-    /* Borders: everything gets a bold black outline */
-    --border: #111111;
-    --border-subtle: #111111;
+    /* Borders: barely there, light catches the edge */
+    --border: rgba(255, 255, 255, .6);
+    --border-subtle: rgba(255, 255, 255, .45);
 
     /* Main highlight */
-    --accent: #ff6a1a;
-    --accent-soft: #ffc9a3;
-    --accent-tint: #ffe6d4;
+    --accent: #f26a21;
+    --accent-soft: rgba(242, 106, 33, .16);
+    --accent-tint: rgba(242, 106, 33, .08);
 
-    /* Secondary accents (dark enough to read as text on white) */
-    --purple: #6b4cf0;
-    --purple-soft: #d8cbff;
-    --yellow: #c98a00;
-    --yellow-soft: #ffe27a;
-    --green: #17925a;
-    --green-soft: #bff0cb;
+    /* Secondary accents (used sparingly, as text and small marks) */
+    --purple: #7a63e0;
+    --purple-soft: rgba(122, 99, 224, .14);
+    --yellow: #d99a12;
+    --yellow-soft: rgba(217, 154, 18, .14);
+    --green: #22a065;
+    --green-soft: rgba(34, 160, 101, .13);
 
     /* States */
-    --live: #e8242b;
-    --danger: #e8242b;
+    --live: #e5392b;
+    --danger: #e5392b;
 
-    /* Neobrutalism panel fills */
-    --nb-ink: #111111;
-    --nb-paper: #fff6e8;
-    --nb-yellow: #ffd23f;
-    --nb-pink: #ff8fc8;
-    --nb-blue: #8ed2ff;
-    --nb-green: #8ee8a6;
-    --nb-purple: #c4abff;
-    --nb-orange: #ff9d5c;
-    --nb-red: #ff6b6b;
+    /* ---------- Soft UI ---------- */
+    --neu-bg: #e6ebf2;
+    --neu-light: rgba(255, 255, 255, .92);
+    --neu-dark: rgba(150, 165, 190, .5);
+    --neu-edge: rgba(255, 255, 255, .55);
+    --neu-dash: rgba(120, 135, 160, .35);
 
-    --nb-border: 3px solid var(--nb-ink);
-    --nb-border-thin: 2px solid var(--nb-ink);
-    --nb-radius: 14px;
-    --nb-radius-sm: 10px;
-    --nb-shadow: 4px 4px 0 var(--nb-ink);
-    --nb-shadow-sm: 3px 3px 0 var(--nb-ink);
-    --nb-shadow-lg: 7px 7px 0 var(--nb-ink);
+    --neu-raise-xs: 2px 2px 5px var(--neu-dark), -2px -2px 5px var(--neu-light);
+    --neu-raise-sm: 4px 4px 10px var(--neu-dark), -4px -4px 10px var(--neu-light);
+    --neu-raise: 8px 8px 18px var(--neu-dark), -7px -7px 16px var(--neu-light);
+    --neu-raise-lg: 16px 16px 34px var(--neu-dark), -14px -14px 30px var(--neu-light);
+    --neu-inset-sm: inset 2px 2px 5px var(--neu-dark), inset -2px -2px 5px var(--neu-light);
+    --neu-inset: inset 4px 4px 9px var(--neu-dark), inset -4px -4px 9px var(--neu-light);
 
-    --font-display: "Unbounded", sans-serif;
-    --font-body: "Space Grotesk", "Unbounded", sans-serif;
+    --neu-accent: linear-gradient(145deg, #ff8a47, #ec5a14);
+    --neu-accent-glow: 0 6px 16px rgba(236, 90, 20, .35);
+    --neu-live: linear-gradient(145deg, #ff5a4a, #d9271c);
+    --neu-live-glow: 0 4px 12px rgba(217, 39, 28, .35);
+
+    /*
+        Names kept from the previous style so the rules below
+        still work: fills are now the surface, ink is navy text.
+    */
+    --nb-ink: var(--text);
+    --nb-paper: var(--neu-bg);
+    --nb-yellow: var(--neu-bg);
+    --nb-pink: var(--neu-bg);
+    --nb-blue: var(--neu-bg);
+    --nb-green: var(--neu-bg);
+    --nb-purple: var(--neu-bg);
+    --nb-orange: var(--neu-bg);
+    --nb-red: var(--neu-bg);
+
+    --nb-border: 1px solid var(--neu-edge);
+    --nb-border-thin: 1px solid var(--neu-edge);
+    --nb-radius: 22px;
+    --nb-radius-sm: 14px;
+    --nb-shadow: var(--neu-raise-sm);
+    --nb-shadow-sm: var(--neu-raise-xs);
+    --nb-shadow-lg: var(--neu-raise);
+
+    --font-display: "Manrope", sans-serif;
+    --font-body: "Manrope", sans-serif;
 }
 
 
@@ -4152,9 +4174,11 @@ body.has-player-profile {
 
 
 /* ==========================================================
-   NEOBRUTALISM
-   Off-white paper, bold black outlines, hard offset
-   shadows, colorful panels and gentle floaty motion.
+   SOFT UI (NEUMORPHISM)
+   Everything is cut from the same soft blue-grey surface and
+   shaped by light: raised elements cast a white highlight up-left
+   and a soft shade down-right; pressed/selected ones are inset.
+   Orange is the one accent, red marks live games.
    This layer comes last and restyles the sections above.
 ========================================================== */
 
@@ -4218,8 +4242,8 @@ body.has-player-profile {
 
 body {
     background-color: var(--nb-paper);
-    background-image: radial-gradient(rgba(17, 17, 17, .13) 1.2px, transparent 1.3px);
-    background-size: 22px 22px;
+    background-image: linear-gradient(160deg, var(--bg-start) 0%, var(--bg-end) 100%);
+    background-attachment: fixed;
     color: var(--text);
 }
 
@@ -4276,7 +4300,7 @@ body {
     border: var(--nb-border-thin);
     border-radius: 50%;
     background-color: var(--nb-orange);
-    box-shadow: 2px 2px 0 var(--nb-ink);
+    box-shadow: var(--neu-raise-xs);
 
     color: var(--nb-ink);
 
@@ -4352,7 +4376,7 @@ body {
 .round-status-dot {
     width: 9px;
     height: 9px;
-    border: 1.5px solid var(--nb-ink);
+    border: 1px solid var(--neu-edge);
 }
 
 .round-status[data-state="live"] {
@@ -4360,7 +4384,7 @@ body {
 }
 
 .round-status[data-state="live"] .round-status-dot {
-    background-color: #fff;
+    background-color: var(--neu-bg);
 }
 
 .round-status[data-state="finished"] {
@@ -4414,9 +4438,9 @@ body {
 .round-chip.is-selected {
     background-color: var(--nb-ink);
     color: #fff;
-    border-color: var(--nb-ink);
-    box-shadow: 3px 3px 0 var(--accent);
-    transform: translate(-1px, -1px);
+    border-color: var(--neu-edge);
+    box-shadow: var(--neu-inset);
+    transform: none;
 }
 
 .round-chip-dot {
@@ -4428,11 +4452,11 @@ body {
 .round-chip.is-progress .round-chip-dot,
 .round-chip.is-live .round-chip-dot {
     background-color: var(--nb-ink);
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
 }
 
 .round-chip.is-selected .round-chip-dot {
-    background-color: #fff;
+    background-color: var(--neu-bg);
     border-color: #fff;
 }
 
@@ -4443,20 +4467,20 @@ body {
 .round-chip:hover,
 .round-nav:hover:not(:disabled) {
     color: var(--nb-ink);
-    border-color: var(--nb-ink);
-    transform: translate(-2px, -2px);
-    box-shadow: 5px 5px 0 var(--nb-ink);
+    border-color: var(--neu-edge);
+    transform: none;
+    box-shadow: var(--neu-raise-sm);
 }
 
 .round-chip.is-selected:hover {
     color: #fff;
-    box-shadow: 5px 5px 0 var(--accent);
+    box-shadow: var(--neu-inset);
 }
 
 .round-chip:active,
 .round-nav:active:not(:disabled) {
-    transform: translate(2px, 2px);
-    box-shadow: 1px 1px 0 var(--nb-ink);
+    transform: none;
+    box-shadow: var(--neu-inset-sm);
 }
 
 
@@ -4490,9 +4514,9 @@ body {
 
 .view-tab:hover {
     color: var(--nb-ink);
-    border-color: var(--nb-ink);
-    transform: translate(-2px, -2px);
-    box-shadow: 6px 6px 0 var(--nb-ink);
+    border-color: var(--neu-edge);
+    transform: none;
+    box-shadow: var(--neu-raise);
 }
 
 .view-tab:hover .view-tab-icon {
@@ -4502,9 +4526,9 @@ body {
 /* Each tab has its own color when active, and sits "pressed in" */
 .view-tab.is-active {
     color: var(--nb-ink);
-    border-color: var(--nb-ink);
-    transform: translate(3px, 3px);
-    box-shadow: 1px 1px 0 var(--nb-ink);
+    border-color: var(--neu-edge);
+    transform: none;
+    box-shadow: var(--neu-inset-sm);
 }
 
 .view-tab.is-active[data-view="game"] {
@@ -4586,23 +4610,23 @@ body {
 }
 
 .game-tab:hover {
-    border-color: var(--nb-ink);
-    transform: translate(-3px, -3px);
+    border-color: var(--neu-edge);
+    transform: none;
     box-shadow: var(--nb-shadow-lg);
 }
 
 .game-tab:active {
-    transform: translate(3px, 3px);
-    box-shadow: 1px 1px 0 var(--nb-ink);
+    transform: none;
+    box-shadow: var(--neu-inset-sm);
 }
 
 /* Selected game: black panel */
 .game-tab.active {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-ink);
     color: #fff;
-    transform: translate(-3px, -3px);
-    box-shadow: 7px 7px 0 var(--accent);
+    transform: none;
+    box-shadow: var(--neu-inset);
 }
 
 .game-tab.is-live {
@@ -4621,7 +4645,7 @@ body {
 }
 
 .game-tab.is-live.active {
-    box-shadow: 7px 7px 0 var(--accent);
+    box-shadow: var(--neu-inset);
 }
 
 .game-status {
@@ -4641,7 +4665,7 @@ body {
 
     border: var(--nb-border-thin);
     border-radius: 999px;
-    background-color: #fff;
+    background-color: var(--neu-bg);
 
     color: var(--nb-ink);
     font-size: 10px;
@@ -4688,7 +4712,7 @@ body {
 
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: rgba(255, 255, 255, .72);
+    background-color: var(--neu-bg);
 }
 
 .game-tab.active .game-row {
@@ -4744,7 +4768,7 @@ body {
 
     border: var(--nb-border);
     border-radius: var(--nb-radius);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow);
 
     color: var(--nb-ink);
@@ -4764,7 +4788,7 @@ body {
 
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow-sm);
 
     color: var(--nb-ink);
@@ -4775,10 +4799,10 @@ body {
 .retry-button:hover,
 .team-backup-button:hover {
     color: var(--nb-ink);
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-yellow);
-    transform: translate(-2px, -2px);
-    box-shadow: 5px 5px 0 var(--nb-ink);
+    transform: none;
+    box-shadow: var(--neu-raise-sm);
 }
 
 
@@ -4828,7 +4852,7 @@ body {
 
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow-sm);
 
     color: var(--nb-ink);
@@ -4838,9 +4862,9 @@ body {
 }
 
 .player-tab:hover {
-    background-color: #fff;
-    transform: translate(-2px, -2px);
-    box-shadow: 5px 5px 0 var(--nb-ink);
+    background-color: var(--neu-bg);
+    transform: none;
+    box-shadow: var(--neu-raise-sm);
 }
 
 .player-tab.is-in-my-team {
@@ -4849,7 +4873,7 @@ body {
 }
 
 .player-tab.is-in-my-team:hover {
-    box-shadow: 5px 5px 0 var(--nb-ink);
+    box-shadow: var(--neu-raise-sm);
 }
 
 .player-info {
@@ -4873,7 +4897,7 @@ body {
 
     padding: 2px 7px;
 
-    border: 1.5px solid var(--nb-ink);
+    border: 1px solid var(--neu-edge);
     border-radius: 999px;
     background-color: var(--nb-paper);
 }
@@ -4919,8 +4943,8 @@ body {
     height: 34px;
 
     border: var(--nb-border-thin);
-    background-color: #fff;
-    box-shadow: 2px 2px 0 var(--nb-ink);
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
 
     color: var(--nb-ink);
     font-size: 18px;
@@ -4928,15 +4952,15 @@ body {
 }
 
 .my-team-button:hover {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-orange);
     color: var(--nb-ink);
-    transform: translate(-1px, -1px);
-    box-shadow: 3px 3px 0 var(--nb-ink);
+    transform: none;
+    box-shadow: var(--neu-raise-sm);
 }
 
 .my-team-button.is-selected {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-ink);
     color: var(--nb-yellow);
 }
@@ -4964,7 +4988,7 @@ body {
 .player-search-input {
     border: var(--nb-border);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow);
 
     color: var(--nb-ink);
@@ -4973,7 +4997,7 @@ body {
 }
 
 .player-search-input:focus {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-yellow);
     box-shadow: var(--nb-shadow-lg);
     outline: none;
@@ -4990,7 +5014,7 @@ body {
 .player-search-results:not(:empty) {
     border: var(--nb-border);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow-lg);
 }
 
@@ -5018,7 +5042,7 @@ body {
 .best-lineup {
     border: var(--nb-border);
     border-radius: var(--nb-radius);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow);
 
     color: var(--nb-ink);
@@ -5061,7 +5085,7 @@ body {
 .season-stat {
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow-sm);
 }
 
@@ -5077,16 +5101,16 @@ body {
 .season-round {
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
-    box-shadow: 2px 2px 0 var(--nb-ink);
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
 
     color: var(--nb-ink);
 }
 
 .season-round:hover {
-    border-color: var(--nb-ink);
-    transform: translate(-2px, -2px);
-    box-shadow: 4px 4px 0 var(--nb-ink);
+    border-color: var(--neu-edge);
+    transform: none;
+    box-shadow: var(--neu-raise-sm);
 }
 
 .season-round.is-live {
@@ -5134,16 +5158,16 @@ body {
 
 .save-team-button:hover,
 .unlock-team-button:hover {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     color: var(--nb-ink);
-    transform: translate(-2px, -2px);
+    transform: none;
     box-shadow: var(--nb-shadow-lg);
 }
 
 .save-team-button:active,
 .unlock-team-button:active {
-    transform: translate(3px, 3px);
-    box-shadow: 1px 1px 0 var(--nb-ink);
+    transform: none;
+    box-shadow: var(--neu-inset-sm);
 }
 
 /* My Team player rows and starter cards */
@@ -5151,13 +5175,13 @@ body {
 .my-team-starters-court .my-team-player {
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow-sm);
 
     color: var(--nb-ink);
 }
 
-.my-team-player[data-role="starter"] { background-color: #fff; }
+.my-team-player[data-role="starter"] { background-color: var(--neu-bg); }
 .my-team-player[data-role="sixth"] { background-color: var(--purple-soft); }
 .my-team-player[data-role="bench"] { background-color: var(--green-soft); }
 .my-team-player[data-captain="true"] { background-color: var(--nb-yellow); }
@@ -5201,22 +5225,22 @@ body {
 }
 
 .my-team-captain-badge {
-    border: 1.5px solid var(--nb-ink);
+    border: 1px solid var(--neu-edge);
     background-color: var(--nb-pink);
     color: var(--nb-ink);
 }
 
 .my-team-role-button,
 .my-team-remove-button {
-    border: 1.5px solid var(--nb-ink);
-    background-color: #fff;
+    border: 1px solid var(--neu-edge);
+    background-color: var(--neu-bg);
     color: var(--nb-ink);
     font-weight: 800;
 }
 
 .my-team-role-button:hover,
 .my-team-remove-button:hover {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-yellow);
     color: var(--nb-ink);
 }
@@ -5225,7 +5249,7 @@ body {
 .my-team-role-button[data-role="sixth"].is-active,
 .my-team-role-button[data-role="bench"].is-active,
 .my-team-captain-button.is-active {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-ink);
     color: #fff;
 }
@@ -5237,7 +5261,7 @@ body {
 
 .my-team-empty-slot,
 .my-team-starters-court .my-team-empty-slot {
-    border: 2px dashed var(--nb-ink);
+    border: 2px dashed var(--neu-dash);
     border-radius: var(--nb-radius-sm);
     background-color: rgba(255, 255, 255, .5);
     color: var(--text-muted);
@@ -5253,7 +5277,7 @@ body {
 .top-player {
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow-sm);
 
     color: var(--nb-ink);
@@ -5262,9 +5286,9 @@ body {
 }
 
 .top-player:hover {
-    border-color: var(--nb-ink);
-    transform: translate(-2px, -2px);
-    box-shadow: 5px 5px 0 var(--nb-ink);
+    border-color: var(--neu-edge);
+    transform: none;
+    box-shadow: var(--neu-raise-sm);
 }
 
 .top-player:nth-child(2) { animation-delay: .04s; }
@@ -5325,7 +5349,7 @@ body {
 }
 
 .lineup-tag {
-    border: 1.5px solid var(--nb-ink);
+    border: 1px solid var(--neu-edge);
     color: var(--nb-ink);
 }
 
@@ -5345,8 +5369,8 @@ body {
 .player-profile {
     border: var(--nb-border);
     border-radius: var(--nb-radius);
-    background: #fff;
-    box-shadow: 10px 10px 0 var(--nb-ink);
+    background: var(--neu-bg);
+    box-shadow: var(--neu-raise-lg);
 
     color: var(--nb-ink);
 }
@@ -5365,13 +5389,13 @@ body {
 .player-profile-close {
     border: var(--nb-border-thin);
     border-radius: 50%;
-    background-color: #fff;
-    box-shadow: 2px 2px 0 var(--nb-ink);
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
     color: var(--nb-ink);
 }
 
 .player-profile-close:hover {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-pink);
     color: var(--nb-ink);
 }
@@ -5438,7 +5462,7 @@ body {
 
 .injury-badge,
 .injury-note {
-    border: 1.5px solid var(--nb-ink);
+    border: 1px solid var(--neu-edge);
 }
 
 
@@ -5494,7 +5518,7 @@ body {
 
     .game-tab:hover,
     .game-tab.active {
-        transform: translate(-2px, -2px);
+        transform: none;
     }
 
     .game-row {
@@ -5563,7 +5587,7 @@ body {
 .season-summary {
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
+    background-color: var(--neu-bg);
 }
 
 .season-total,
@@ -5607,7 +5631,7 @@ body {
 
     border: var(--nb-border);
     border-radius: var(--nb-radius);
-    background-color: #fff;
+    background-color: var(--neu-bg);
     box-shadow: var(--nb-shadow);
 }
 
@@ -5648,7 +5672,7 @@ body {
 }
 
 .swipe-tab.is-active {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-yellow);
     color: var(--nb-ink);
 }
@@ -5778,11 +5802,11 @@ body {
         padding: 6px 7px 6px 11px;
 
         border-width: 2px;
-        box-shadow: 2px 2px 0 var(--nb-ink);
+        box-shadow: var(--neu-raise-xs);
     }
 
     .player-tab:hover {
-        box-shadow: 3px 3px 0 var(--nb-ink);
+        box-shadow: var(--neu-raise-sm);
     }
 
     .player-info {
@@ -5961,14 +5985,14 @@ body {
 
     border: var(--nb-border-thin);
     border-radius: var(--nb-radius-sm);
-    background-color: #fff;
-    box-shadow: 2px 2px 0 var(--nb-ink);
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
 
     scroll-snap-align: end;
 }
 
 .player-profile-game.is-live {
-    border-color: var(--nb-ink);
+    border-color: var(--neu-edge);
     background-color: var(--nb-red);
 }
 
@@ -6006,7 +6030,7 @@ body {
     width: 100%;
     padding: 18px;
 
-    border: 2px dashed var(--nb-ink);
+    border: 2px dashed var(--neu-dash);
     border-radius: var(--nb-radius-sm);
 
     color: var(--text-muted);
@@ -6161,13 +6185,13 @@ body {
 }
 
 .external-team-link:hover {
-    transform: translate(-2px, -2px);
+    transform: none;
     box-shadow: var(--nb-shadow-lg);
 }
 
 .external-team-link:active {
-    transform: translate(3px, 3px);
-    box-shadow: 1px 1px 0 var(--nb-ink);
+    transform: none;
+    box-shadow: var(--neu-inset-sm);
 }
 
 .external-team-link:focus-visible {
@@ -6204,8 +6228,746 @@ body {
 
     border: var(--nb-border-thin);
     border-radius: 50%;
-    background-color: #fff;
-    box-shadow: 2px 2px 0 var(--nb-ink);
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
+}
+
+
+/* ==========================================================
+   SOFT UI ACCENTS
+   The few places with color or a pressed-in look.
+========================================================== */
+
+/* Softer motion: drift without the tilt, gentle flash */
+@keyframes nbFloatTilt {
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 -5px; }
+}
+
+@keyframes nbFlash {
+    0% { scale: 1; }
+    25% { scale: 1.16; color: var(--accent); }
+    100% { scale: 1; }
+}
+
+/* ---------- Header ---------- */
+
+.navbar {
+    border-bottom: 0;
+    background-color: rgba(230, 235, 242, .88);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 6px 18px rgba(150, 165, 190, .3);
+
+    color: var(--text);
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.navbar-icon {
+    border: 0;
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow);
+    color: #fff;
+}
+
+/* ---------- Round panel ---------- */
+
+.round-panel {
+    border: 0;
+    border-radius: 28px;
+    box-shadow: var(--neu-raise);
+}
+
+.round-heading-label {
+    color: var(--text-muted);
+    font-weight: 700;
+}
+
+.round-heading-number {
+    min-width: 64px;
+    height: 64px;
+
+    border: 0;
+    border-radius: 50%;
+    box-shadow: var(--neu-raise-sm);
+
+    color: var(--accent);
+    font-weight: 800;
+}
+
+.round-status {
+    border: 0;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset-sm);
+
+    color: var(--text-muted);
+}
+
+.round-status-dot {
+    border: 0;
+}
+
+.round-status[data-state="live"],
+.round-status[data-state="finished"] {
+    background-color: var(--neu-bg);
+}
+
+.round-status[data-state="live"] {
+    color: var(--live);
+}
+
+.round-status[data-state="live"] .round-status-dot {
+    background-color: var(--live);
+    box-shadow: 0 0 8px rgba(229, 57, 43, .6);
+}
+
+.round-status[data-state="finished"] .round-status-dot {
+    background-color: var(--green);
+}
+
+.round-nav,
+.round-chip {
+    border: 0;
+    color: var(--text-muted);
+}
+
+.round-chip-dot,
+.round-chip.is-finished .round-chip-dot,
+.round-chip.is-progress .round-chip-dot,
+.round-chip.is-live .round-chip-dot {
+    border: 0;
+    background-color: var(--text-faint);
+}
+
+.round-chip.is-finished .round-chip-dot { background-color: var(--green); }
+.round-chip.is-progress .round-chip-dot { background-color: var(--accent); }
+.round-chip.is-live .round-chip-dot { background-color: var(--live); }
+
+.round-chip:hover,
+.round-nav:hover:not(:disabled) {
+    color: var(--text);
+}
+
+.round-chip.is-selected,
+.round-chip.is-selected:hover {
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset);
+
+    color: var(--accent);
+    font-weight: 800;
+}
+
+.round-chip.is-selected .round-chip-dot {
+    border: 0;
+}
+
+/* ---------- View tabs ---------- */
+
+.view-tab {
+    border: 0;
+    border-radius: 18px;
+    color: var(--text-muted);
+}
+
+.view-tab-icon {
+    color: currentColor;
+    stroke-width: 1.9;
+}
+
+.view-tab:hover {
+    color: var(--text);
+}
+
+.view-tab:hover .view-tab-icon {
+    color: currentColor;
+}
+
+.view-tab.is-active,
+.view-tab.is-active[data-view] {
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset);
+    color: var(--accent);
+}
+
+.view-tab.is-active .view-tab-icon {
+    color: var(--accent);
+}
+
+/* ---------- Game panels ---------- */
+
+.game-tab,
+.game-tab.is-live {
+    border: 0;
+    border-radius: 22px;
+    box-shadow: var(--neu-raise-sm);
+}
+
+.game-tab:hover,
+.game-tab.is-live:hover {
+    box-shadow: var(--neu-raise);
+}
+
+/* Selected game sits pressed in, with an orange edge */
+.game-tab.active,
+.game-tab.is-live.active {
+    background-color: var(--neu-bg);
+    color: var(--text);
+    box-shadow: var(--neu-inset), 0 0 0 2px var(--accent-soft);
+}
+
+.game-row,
+.game-tab.active .game-row {
+    border: 0;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset-sm);
+}
+
+.game-time,
+.game-tab.is-live .game-time,
+.game-tab.active .game-time {
+    border: 0;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
+    color: var(--text-muted);
+}
+
+.game-tab.is-live .game-time {
+    background: var(--neu-live);
+    box-shadow: var(--neu-live-glow);
+    color: #fff;
+}
+
+.game-tab.is-live .game-status::before {
+    border: 0;
+    background-color: var(--live);
+    box-shadow: 0 0 8px rgba(229, 57, 43, .6);
+}
+
+.game-score.is-winner::after {
+    color: var(--accent);
+}
+
+/* ---------- Messages and plain buttons ---------- */
+
+.loading-alert {
+    border: 0;
+    border-radius: 18px;
+    color: var(--text-muted);
+}
+
+.load-error {
+    color: var(--danger);
+}
+
+.retry-button,
+.team-backup-button {
+    border: 0;
+    color: var(--text);
+}
+
+.retry-button:hover,
+.team-backup-button:hover {
+    background-color: var(--neu-bg);
+    color: var(--accent);
+}
+
+.retry-button:active,
+.team-backup-button:active {
+    box-shadow: var(--neu-inset-sm);
+}
+
+/* ---------- Game stats ---------- */
+
+.home-team-name,
+.away-team-name {
+    border: 0;
+    border-radius: 16px;
+}
+
+.home-team-name {
+    color: var(--accent);
+}
+
+.player-tab {
+    border: 0;
+    border-radius: 16px;
+}
+
+/* In My Team: pressed in, with an orange mark on the left */
+.player-tab.is-in-my-team,
+.player-tab.is-in-my-team:hover {
+    background-color: var(--neu-bg);
+    background-image: linear-gradient(var(--accent), var(--accent));
+    background-position: 0 50%;
+    background-repeat: no-repeat;
+    background-size: 4px 56%;
+    box-shadow: var(--neu-inset-sm);
+}
+
+/* Stat pills on wide screens; phones show them as plain text */
+@media (min-width: 769px) {
+    .player-stats .stat-pair {
+        border: 0;
+        background-color: var(--neu-bg);
+        box-shadow: var(--neu-inset-sm);
+    }
+}
+
+.player-fpts .js-fpts,
+.player-fpts .js-fpts.js-fpts {
+    border: 0;
+    border-radius: 12px;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset-sm);
+    color: var(--text);
+    font-weight: 800;
+}
+
+.player-tab.is-in-my-team .player-fpts .js-fpts {
+    color: var(--accent);
+}
+
+.my-team-button {
+    border: 0;
+    color: var(--text-muted);
+}
+
+.my-team-button:hover {
+    background-color: var(--neu-bg);
+    color: var(--accent);
+}
+
+/* Added: the one bright button, like a lit switch */
+.my-team-button.is-selected,
+.my-team-button.is-selected:hover {
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow);
+    color: #fff;
+}
+
+.my-team-button:disabled,
+.my-team-button.is-locked {
+    box-shadow: var(--neu-inset-sm);
+}
+
+/* ---------- Swipe buttons: an inset track with a raised knob ---------- */
+
+.swipe-tabs {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: var(--neu-inset);
+}
+
+.swipe-tab {
+    border: 0;
+    border-radius: 13px;
+    color: var(--text-muted);
+    font-weight: 800;
+}
+
+.swipe-tab.is-active,
+.my-team-swipe .swipe-tab.is-active:first-child,
+.my-team-swipe .swipe-tab.is-active:last-child,
+.stats-tabs .swipe-tab.is-active:first-child,
+.stats-tabs .swipe-tab.is-active:last-child {
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
+    color: var(--accent);
+}
+
+/* ---------- Search ---------- */
+
+.player-search-title,
+.my-team-section-title,
+.team-backup-title,
+.my-team-subsection-title {
+    color: var(--text);
+}
+
+.player-search-input {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: var(--neu-inset);
+}
+
+.player-search-input:focus {
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset), 0 0 0 2px var(--accent-soft);
+}
+
+.player-search-icon {
+    color: var(--text-muted);
+}
+
+.player-search-results:not(:empty) {
+    border: 0;
+    border-radius: 18px;
+}
+
+.player-search-result {
+    border-bottom: 1px solid rgba(150, 165, 190, .18);
+}
+
+.player-search-result:hover {
+    background-color: var(--surface-hover);
+}
+
+/* ---------- My Team ---------- */
+
+.my-team-empty,
+.season-overview:not(:empty),
+.team-backup,
+.my-team-total,
+.best-lineup,
+.external-team-link {
+    border: 0;
+    border-radius: 24px;
+}
+
+.my-team-empty span,
+.my-team-total strong,
+.season-total strong,
+.best-lineup-total {
+    color: var(--accent);
+}
+
+.my-team-total strong {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.my-team-locked-banner {
+    border: 0;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset-sm);
+    color: var(--yellow);
+}
+
+/* Save: the primary, lit button */
+.save-team-button,
+.save-team-button:hover {
+    border: 0;
+    border-radius: 18px;
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow), var(--neu-raise-sm);
+    color: #fff;
+    letter-spacing: .08em;
+}
+
+.save-team-button:hover {
+    filter: brightness(1.05);
+}
+
+.save-team-button:active {
+    filter: brightness(.94);
+    box-shadow: var(--neu-accent-glow);
+}
+
+.unlock-team-button {
+    border: 0;
+    border-radius: 18px;
+    background-color: var(--neu-bg);
+    color: var(--yellow);
+}
+
+.unlock-team-button:active {
+    box-shadow: var(--neu-inset-sm);
+}
+
+.my-team-player,
+.my-team-starters-court .my-team-player {
+    border: 0;
+    border-radius: 18px;
+}
+
+/* Role marks: a colored bar on the left instead of colored cards */
+.my-team-player[data-role],
+.my-team-player[data-captain="true"] {
+    background-color: var(--neu-bg);
+    background-position: 0 50%;
+    background-repeat: no-repeat;
+    background-size: 4px 50%;
+}
+
+.my-team-player[data-role="sixth"] { background-image: linear-gradient(var(--purple), var(--purple)); }
+.my-team-player[data-role="bench"] { background-image: linear-gradient(var(--green), var(--green)); }
+.my-team-player[data-captain="true"] { background-image: linear-gradient(var(--accent), var(--accent)); }
+
+.my-team-player-photo,
+.my-team-starters-court .my-team-player-photo {
+    border: 0;
+    border-radius: 50%;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset-sm);
+}
+
+.my-team-captain-badge {
+    border: 0;
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow);
+    color: #fff;
+}
+
+.my-team-role-button,
+.my-team-remove-button {
+    border: 0;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
+    color: var(--text-muted);
+}
+
+.my-team-role-button:hover {
+    background-color: var(--neu-bg);
+    color: var(--accent);
+}
+
+.my-team-remove-button:hover {
+    background-color: var(--neu-bg);
+    color: var(--danger);
+}
+
+.my-team-role-button.is-active,
+.my-team-role-button[data-role="sixth"].is-active,
+.my-team-role-button[data-role="bench"].is-active {
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-inset-sm);
+    color: var(--accent);
+}
+
+.my-team-role-button[data-role="sixth"].is-active { color: var(--purple); }
+.my-team-role-button[data-role="bench"].is-active { color: var(--green); }
+
+.my-team-captain-button.is-active {
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow);
+    color: #fff;
+}
+
+.my-team-empty-slot,
+.my-team-starters-court .my-team-empty-slot {
+    border-color: var(--neu-dash);
+    border-radius: 18px;
+    background-color: transparent;
+    color: var(--text-faint);
+}
+
+.my-team-player-list.is-drag-over {
+    background-color: var(--accent-tint);
+}
+
+/* ---------- Season overview ---------- */
+
+.season-summary {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: var(--neu-inset);
+}
+
+.season-total,
+.season-stat {
+    border: 0;
+    border-radius: 14px;
+}
+
+.season-stat.is-best .season-stat-value { color: var(--green); }
+.season-stat.is-worst .season-stat-value { color: var(--danger); }
+
+.season-round {
+    border: 0;
+    border-radius: 14px;
+}
+
+.season-round.is-live {
+    color: var(--live);
+}
+
+.season-round.is-unsaved {
+    border: 1px dashed var(--neu-dash);
+}
+
+/* ---------- Top players ---------- */
+
+.top-player {
+    border: 0;
+    border-radius: 18px;
+}
+
+.top-player.is-in-my-team {
+    background-color: var(--neu-bg);
+    background-image: linear-gradient(var(--accent), var(--accent));
+    background-position: 0 50%;
+    background-repeat: no-repeat;
+    background-size: 4px 50%;
+    box-shadow: var(--neu-inset-sm);
+}
+
+.top-player.is-worst .my-team-contribution {
+    color: var(--danger);
+}
+
+.top-player-rank {
+    border: 0;
+    border-radius: 50%;
+    box-shadow: var(--neu-inset-sm);
+    color: var(--text-muted);
+}
+
+.top-player-rank.is-first {
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow);
+    color: #fff;
+}
+
+.lineup-tag {
+    border: 0;
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs);
+}
+
+.lineup-tag.is-captain { background-color: var(--neu-bg); color: var(--accent); }
+.lineup-tag.is-starter { background-color: var(--neu-bg); color: var(--text); }
+.lineup-tag.is-sixth { background-color: var(--neu-bg); color: var(--purple); }
+.lineup-tag.is-bench { background-color: var(--neu-bg); color: var(--green); }
+
+/* ---------- Player profile ---------- */
+
+.player-profile-overlay {
+    background-color: rgba(214, 222, 233, .55);
+    backdrop-filter: blur(6px);
+}
+
+.player-profile {
+    border: 0;
+    border-radius: 30px;
+    background: var(--neu-bg);
+}
+
+.player-profile-header {
+    margin: 0;
+    border: 0;
+    background-color: transparent;
+}
+
+.player-profile-photo {
+    border: 0;
+    border-radius: 50%;
+    box-shadow: var(--neu-inset);
+}
+
+.player-profile-close {
+    border: 0;
+    box-shadow: var(--neu-raise-xs);
+    color: var(--text-muted);
+}
+
+.player-profile-close:hover {
+    background-color: var(--neu-bg);
+    color: var(--accent);
+}
+
+.player-profile-average {
+    border: 0;
+    border-radius: 20px;
+    box-shadow: var(--neu-inset);
+}
+
+.player-profile-average strong {
+    color: var(--accent);
+}
+
+.player-profile-game {
+    border: 0;
+    border-radius: 14px;
+}
+
+.player-profile-game.is-live {
+    background-color: var(--neu-bg);
+    box-shadow: var(--neu-raise-xs), 0 0 0 2px rgba(229, 57, 43, .35);
+}
+
+.player-profile-game.is-live .player-profile-game-info {
+    color: var(--live);
+}
+
+.player-profile-bar {
+    border: 0;
+    border-radius: 999px;
+    box-shadow: var(--neu-inset-sm);
+}
+
+.player-profile-bar-fill {
+    border: 0;
+    border-radius: 999px;
+    background: var(--neu-accent);
+}
+
+.player-profile-bar-fill.is-negative {
+    background: var(--neu-live);
+}
+
+.player-profile-no-games {
+    border-color: var(--neu-dash);
+}
+
+/* ---------- Room for soft shadows inside scrolling rows ---------- */
+
+/* Soft shadows spread further than hard ones; give them space
+   inside scroll containers so they aren't cut off at the edges */
+.swipe-panes {
+    margin: -8px -10px 0;
+}
+
+.swipe-pane,
+.swipe-panes > * {
+    padding: 8px 10px 16px;
+}
+
+/* Desktop shows both teams side by side: no swipe spacing */
+@media (min-width: 769px) {
+    .stats-container.swipe-panes {
+        margin: 0 auto;
+    }
+
+    .stats-container.swipe-panes > * {
+        padding: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-container.swipe-panes {
+        width: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .game-selector {
+        margin: -10px 0 -12px;
+        padding: 14px 16px 22px;
+    }
+}
+
+.player-profile-games {
+    margin: 0 -10px;
+    padding: 10px 12px 16px;
+}
+
+
+/* ---------- BasketNews link ---------- */
+
+.external-team-link:active {
+    box-shadow: var(--neu-inset);
+}
+
+.external-team-link-icon {
+    border: 0;
+    background: var(--neu-accent);
+    box-shadow: var(--neu-accent-glow);
+    color: #fff;
+}
+
+.injury-badge,
+.injury-note {
+    border: 0;
 }
 
 

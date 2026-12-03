@@ -1,5 +1,5 @@
-import { setupSwipePanes, showPane } from "./swipe-panes.js?v=30";
-import { setupCountUp } from "./count-up.js?v=30";
+import { setupSwipePanes, showPane } from "./swipe-panes.js?v=31";
+import { setupCountUp } from "./count-up.js?v=31";
 
 
 /*

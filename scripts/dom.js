@@ -1,22 +1,22 @@
-import { fetchAndUpdate } from "./api-stats.js?v=30";
+import { fetchAndUpdate } from "./api-stats.js?v=31";
 
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=30";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=31";
 
-import { gameSelect } from "./game-selector.js?v=30";
+import { gameSelect } from "./game-selector.js?v=31";
 
-import { setupPlayerSearch } from "./player-search.js?v=30";
+import { setupPlayerSearch } from "./player-search.js?v=31";
 
-import { setupPlayerProfile } from "./player-profile.js?v=30";
+import { setupPlayerProfile } from "./player-profile.js?v=31";
 
-import { setupTopPlayers } from "./top-players.js?v=30";
+import { setupTopPlayers } from "./top-players.js?v=31";
 
-import { setupSeasonOverview } from "./season-overview.js?v=30";
+import { setupSeasonOverview } from "./season-overview.js?v=31";
 
-import { setupBackup } from "./backup.js?v=30";
+import { setupBackup } from "./backup.js?v=31";
 
-import { setupInjuries } from "./injuries.js?v=30";
+import { setupInjuries } from "./injuries.js?v=31";
 
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=30";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=31";
 
 
 
@@ -54,7 +54,7 @@ import {
 
     MAX_BENCH
 
-} from "./my-team.js?v=30";
+} from "./my-team.js?v=31";
 
 
 
