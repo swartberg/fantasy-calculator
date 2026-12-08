@@ -180,7 +180,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "Not included in 12-man roster in Round 15 (coach's decision)"
+      "comment": "Not included in 12-man roster in Round 15 (coach's decision). Played in the domestic league (12.07)"
     },
     {
       "name": "Berk Ugurlu",
@@ -189,7 +189,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "Ruled out for Round 15 after DNP in Rounds 11-14 (coach's decision)"
+      "comment": "Ruled out for Round 15 after DNP in Rounds 11-14 (coach's decision). Played in the domestic league (12.07)"
     },
     {
       "name": "Patrick Baldwin Jr.",
@@ -423,7 +423,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 10-15 (coach's decision). Played in the domestic league (12.05)"
+      "comment": "DNP in Rounds 10-15 (coach's decision). Played in the domestic league (12.07)"
     },
     {
       "name": "Bruno Caboclo",
@@ -432,7 +432,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 11-15 (calf tear). DNP in the domestic league (12.05)"
+      "comment": "DNP in Rounds 11-15 (calf tear). DNP in the domestic league (12.07)"
     },
     {
       "name": "Khadeen Carrington",
@@ -441,7 +441,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 11-15 (coach's decision). Played in the domestic league (12.05)"
+      "comment": "DNP in Rounds 11-15 (coach's decision). Played in the domestic league (12.07)"
     },
     {
       "name": "Tyler Ennis",
@@ -450,7 +450,7 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 16",
-      "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.05)"
+      "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.07)"
     },
     {
       "name": "Guy Palatin",
@@ -468,7 +468,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 7-15 (coach's decision). Played in the domestic league (12.05)"
+      "comment": "DNP in Rounds 7-15 (coach's decision). DNP in the domestic league (12.07)"
     },
     {
       "name": "Kenneth Faried",
@@ -549,7 +549,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 10-15 (coach's decision)"
+      "comment": "DNP in Rounds 10-15 (coach's decision).Played in the domestic league (12.07)"
     },
     {
       "name": "Shane Hunter",
@@ -576,7 +576,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 12-15 (coach's decision)"
+      "comment": "DNP in Rounds 12-15 (coach's decision). Played in the domestic league (12.07)"
     },
     {
       "name": "Daniel Theis",
@@ -585,7 +585,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Round 15 (undisclosed)"
+      "comment": "DNP in Round 15 (undisclosed). DNP in the domestic league (12.07)"
     },
     {
       "name": "Georgios Bourneles",
@@ -900,7 +900,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 1-15 (coach's decision)"
+      "comment": "DNP in Rounds 1-15 (coach's decision). DNP in the domestic league (12.07)"
     },
     {
       "name": "Marcus Joshua Carr",
@@ -909,7 +909,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "Left hand injury suffered in Round 15 (fracture ruled out after MRI)"
+      "comment": "Left hand injury suffered in Round 15 (fracture ruled out after MRI). DNP in the domestic league (12.07)"
     },
     {
       "name": "Davide Casarin",
@@ -927,7 +927,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Round 13-15 (coach's decision)"
+      "comment": "DNP in Round 13-15 (coach's decision). Played in the domestic league (12.07)"
     },
     {
       "name": "Bobi Klintman",
@@ -936,7 +936,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Rounds 14-15 (left ankle sprain)"
+      "comment": "DNP in Rounds 14-15 (left ankle sprain). DNP in the domestic league (12.07)"
     },
     {
       "name": "Kaodirichi Akobundu-Ehiogu",
@@ -975,5 +975,5 @@
       "comment": "Ruled out for Round 15 (Aggravated previous hamstring injury in Round 6)"
     }
   ],
-  "updatedAt": "2026-12-07T15:33:15.272Z"
+  "updatedAt": "2026-12-08T05:06:20.355Z"
 }
