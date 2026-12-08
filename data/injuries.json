@@ -102,6 +102,15 @@
       "comment": "DNP in Rounds 14-15 (hip/psoas muscle injury). DNP in the domestic league (12.06). Unlikely to return in Round 16."
     },
     {
+      "name": "Aleksander Balcerowski",
+      "teamName": "Barça",
+      "team": null,
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 16",
+      "comment": "DNP in the domestic league (illness)"
+    },
+    {
       "name": "Tosan Evbuomwan",
       "teamName": "Barça",
       "team": null,
@@ -528,8 +537,8 @@
       "name": "Patrick Mills",
       "teamName": "LDLC ASVEL Villeurbanne",
       "team": "ASV",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 16",
       "comment": "Not included in 12-man roster in Round 15 as he traveled to the United States. DNP in the domestic league (12.06)"
     },
@@ -846,7 +855,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 16",
-      "comment": "DNP in Round 15 (right hamstring tendinosis), also dealing with recurring knee problems. DNP in the domestic league (12.06)"
+      "comment": "DNP in Round 15 (right hamstring tendinosis); DNP in the domestic league but is travelling with the team to A Coruna and is set to travel to Paris for Round 16 "
     },
     {
       "name": "Olivier Sarr",
@@ -975,5 +984,5 @@
       "comment": "Ruled out for Round 15 (Aggravated previous hamstring injury in Round 6)"
     }
   ],
-  "updatedAt": "2026-12-08T05:06:20.355Z"
+  "updatedAt": "2026-12-08T18:39:48.156Z"
 }
