@@ -147,6 +147,15 @@
       "comment": "Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury)"
     },
     {
+      "name": "Justin Minaya",
+      "teamName": "Barça",
+      "team": null,
+      "status": "out",
+      "label": "Out",
+      "round": "Round 17",
+      "comment": "Suffered a right leg soleus injury (12.13), out for three weeks"
+    },
+    {
       "name": "Josh Nebo",
       "teamName": "Barça",
       "team": null,
@@ -930,5 +939,5 @@
       "comment": "DNP in Rounds 8-16 (coach's decision). DNP in the domestic league (12.12)"
     }
   ],
-  "updatedAt": "2026-12-13T06:28:26.871Z"
+  "updatedAt": "2026-12-13T23:52:08.096Z"
 }
