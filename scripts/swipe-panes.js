@@ -86,6 +86,8 @@ function bindGroup(group) {
     };
 
     const setActive = index => {
+        const changed = group.dataset.pane !== String(index);
+
         openPanes[key] = index;
 
         group.dataset.pane = index;
@@ -98,6 +100,11 @@ function bindGroup(group) {
         });
 
         fitHeight();
+
+        // Lets a panel load its content when it's first opened
+        if (changed) {
+            group.dispatchEvent(new CustomEvent("swipe:change", { detail: { index } }));
+        }
     };
 
     const show = (index, smooth) => {

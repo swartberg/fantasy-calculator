@@ -1,7 +1,7 @@
-import { TEAM_ABB } from "./teams.js?v=34";
-import { isPlayerSelected, getMyTeam } from "./my-team.js?v=34";
-import { getGameSummaries, getRoundGames } from "./season-games.js?v=34";
-import { getBestLineup, scoreTeam } from "./round-scores.js?v=34";
+import { TEAM_ABB } from "./teams.js?v=35";
+import { isPlayerSelected, getMyTeam } from "./my-team.js?v=35";
+import { getGameSummaries, getRoundGames } from "./season-games.js?v=35";
+import { getBestLineup, scoreTeam } from "./round-scores.js?v=35";
 
 // Role tags for the best possible lineup
 const ROLE_TAGS = {
@@ -20,6 +20,13 @@ let refreshLoop = null;
 
 // Ignore results of a render that a newer one replaced
 let renderToken = 0;
+let seasonToken = 0;
+
+// Round the Season panel was last built for (null: not built)
+let seasonRound = null;
+
+// Season ranking: only players with at least half the rounds' games
+const SEASON_MIN_SHARE = .5;
 
 
 /* =========================
@@ -27,8 +34,11 @@ let renderToken = 0;
 ========================= */
 
 /*
-    Top Players tab: the round's 10 best fantasy
-    scorers and its worst one, for the selected round.
+    Top Players tab, two swipe panels:
+    - Round: the selected round's 10 best fantasy scorers,
+      its worst one and the best possible lineup
+    - Season: the 10 best fantasy point averages through
+      the selected round (loaded when first opened)
 */
 export function setupTopPlayers({ getRound }) {
     const view = document.querySelector(".js-view-top-players");
@@ -38,6 +48,19 @@ export function setupTopPlayers({ getRound }) {
 
     const isOpen = () => view.style.display === "block";
 
+    const group = buildPanels();
+
+    if (!group) return;
+
+    const seasonOpen = () => group.dataset.pane === "1";
+
+    // Season panel loads the first time it's opened for a round
+    group.addEventListener("swipe:change", event => {
+        if (event.detail.index === 1 && seasonRound !== getRound()) {
+            renderSeasonTop(getRound());
+        }
+    });
+
     document.addEventListener("click", event => {
         const tab = event.target.closest(".js-view-tab");
 
@@ -45,6 +68,10 @@ export function setupTopPlayers({ getRound }) {
 
         if (tab.dataset.view === "top-players") {
             renderTopPlayers(getRound(), true);
+
+            if (seasonOpen() && seasonRound !== getRound()) {
+                renderSeasonTop(getRound());
+            }
         }
         else {
             stopRefresh();
@@ -52,10 +79,41 @@ export function setupTopPlayers({ getRound }) {
     });
 
     roundSelector?.addEventListener("change", () => {
+        // The season ranking is through the selected round
+        seasonRound = null;
+
         if (isOpen()) {
             renderTopPlayers(getRound(), true);
+
+            if (seasonOpen()) {
+                renderSeasonTop(getRound());
+            }
         }
     });
+}
+
+
+// The Round / Season switch and its two panels, built once
+function buildPanels() {
+    const container = document.querySelector(".top-players-container");
+
+    if (!container) return null;
+
+    container.innerHTML = `
+        <div class="swipe-group top-players-swipe js-swipe-group" data-swipe-key="top-players">
+            <div class="swipe-tabs" role="tablist">
+                <button class="swipe-tab js-swipe-tab" type="button" role="tab">Round</button>
+                <button class="swipe-tab js-swipe-tab" type="button" role="tab">Season</button>
+            </div>
+
+            <div class="swipe-panes js-swipe-panes">
+                <div class="swipe-pane js-top-round"></div>
+                <div class="swipe-pane js-top-season"></div>
+            </div>
+        </div>
+    `;
+
+    return container.querySelector(".js-swipe-group");
 }
 
 
@@ -77,7 +135,7 @@ function stopRefresh() {
     round; live refreshes update in place.
 */
 async function renderTopPlayers(round, showLoading) {
-    const container = document.querySelector(".top-players-container");
+    const container = document.querySelector(".js-top-round");
 
     if (!container) return;
 
@@ -182,6 +240,178 @@ async function renderTopPlayers(round, showLoading) {
             renderTopPlayers(round, false);
         }, REFRESH_INTERVAL);
     }
+}
+
+
+/* =========================
+   SEASON
+========================= */
+
+/*
+    Highest average fantasy points over finished games,
+    through the selected round. Players need at least half
+    as many games as there are rounds with finished games,
+    so one big night doesn't top the list.
+*/
+async function renderSeasonTop(round) {
+    const container = document.querySelector(".js-top-season");
+
+    if (!container) return;
+
+    const token = ++seasonToken;
+
+    seasonRound = round;
+
+    container.innerHTML = `
+        <div class="my-team-loading js-season-top-loading">Loading season…</div>
+    `;
+
+    const games = Array.from({ length: round }, (_, index) => getRoundGames(index + 1)).flat();
+
+    let summaries;
+
+    try {
+        summaries = await getGameSummaries(games, (loaded, total) => {
+            const loading = container.querySelector(".js-season-top-loading");
+
+            if (token === seasonToken && loading) {
+                loading.textContent = `Loading season… ${Math.round(loaded / total * 100)}%`;
+            }
+        });
+    }
+    catch (error) {
+        console.error("Error loading season top players:", error);
+
+        if (token !== seasonToken) return;
+
+        seasonRound = null;
+
+        container.innerHTML = `
+            <div class="my-team-empty">
+                <span>SEASON</span>
+                <p>
+                    Couldn't load the season.
+                    <button class="retry-button js-season-top-retry" type="button">Retry</button>
+                </p>
+            </div>
+        `;
+
+        container.querySelector(".js-season-top-retry").addEventListener("click", () => {
+            renderSeasonTop(round);
+        });
+
+        return;
+    }
+
+    if (token !== seasonToken) return;
+
+    const finished = summaries.filter(summary => !summary.live);
+
+    const roundsPlayed = new Set(finished.map(summary => Math.ceil(summary.gameCode / 10))).size;
+
+    const minGames = Math.max(1, Math.ceil(roundsPlayed * SEASON_MIN_SHARE));
+
+    const ranked = getSeasonPlayers(finished)
+        .filter(player => player.games >= minGames)
+        .sort((a, b) => b.fpts - a.fpts || b.points - a.points)
+        .slice(0, TOP_COUNT);
+
+    if (!ranked.length) {
+        container.innerHTML = `
+            <div class="my-team-empty">
+                <span>SEASON</span>
+                <p>No finished games through round ${round} yet.</p>
+            </div>
+        `;
+
+        return;
+    }
+
+    container.innerHTML = `
+        <div class="my-team-header">
+            <span>TOP ${TOP_COUNT} AVERAGES</span>
+            <strong>THROUGH ROUND ${round}</strong>
+        </div>
+
+        <p class="top-players-season-note">
+            Average fantasy points per finished game · at least ${minGames} ${minGames === 1 ? "game" : "games"}
+        </p>
+
+        <div class="my-team-player-list">
+            ${ranked.map((player, index) => createSeasonRow(player, index + 1, round)).join("")}
+        </div>
+    `;
+}
+
+
+// Per player: games, average fantasy points and points, latest team
+function getSeasonPlayers(summaries) {
+    const players = new Map();
+
+    // Oldest first, so the latest game's team wins
+    [...summaries]
+        .sort((a, b) => a.gameCode - b.gameCode)
+        .forEach(summary => {
+            summary.players.forEach(player => {
+                const id = String(player.id);
+
+                const entry = players.get(id) || {
+                    id,
+                    name: player.name,
+                    games: 0,
+                    totalFpts: 0,
+                    totalPoints: 0
+                };
+
+                entry.team = player.team;
+                entry.games += 1;
+                entry.totalFpts += Number(player.fpts) || 0;
+                entry.totalPoints += Number(player.points) || 0;
+
+                players.set(id, entry);
+            });
+        });
+
+    return [...players.values()].map(player => ({
+        ...player,
+        fpts: player.totalFpts / player.games,
+        points: player.totalPoints / player.games
+    }));
+}
+
+
+function createSeasonRow(player, rank, round) {
+    const inMyTeam = isPlayerSelected(round, player.id);
+
+    return `
+        <div
+            class="my-team-player top-player js-open-profile ${inMyTeam ? "is-in-my-team" : ""}"
+            data-player-id="${player.id}"
+            data-player-name="${player.name}"
+            data-player-team="${player.team}"
+        >
+            <div class="my-team-player-info">
+                <span class="top-player-rank ${rank === 1 ? "is-first" : ""}">${rank}</span>
+
+                <img
+                    class="top-player-logo"
+                    src="images/teams/${player.team}.svg"
+                    alt="${player.team}"
+                >
+
+                <span class="my-team-player-name">${formatPlayerName(player.name)}</span>
+                <span class="my-team-player-team">${TEAM_ABB[player.team] || player.team}</span>
+            </div>
+
+            <div class="top-player-stats">
+                <span>${player.games} GP · ${player.points.toFixed(1)} PTS</span>
+            </div>
+
+            <div class="my-team-player-score">
+                <span class="my-team-contribution">${player.fpts.toFixed(1)}</span>
+            </div>
+        </div>
+    `;
 }
 
 

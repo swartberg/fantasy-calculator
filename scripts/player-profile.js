@@ -1,6 +1,6 @@
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=34";
-import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=34";
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=34";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=35";
+import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=35";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=35";
 
 let modal = null;
 
@@ -76,7 +76,7 @@ async function openPlayerProfile(player, round) {
             if (token === openToken && loading) {
                 loading.textContent = `Loading season… ${Math.round(loaded / total * 100)}%`;
             }
-        }, { needStats: true });
+        });
     }
     catch (error) {
         console.error("Error loading player profile:", error);
@@ -121,6 +121,55 @@ async function openPlayerProfile(player, round) {
     }
 
     loadPlayerPhoto(content.querySelector(".player-profile-photo"), player.name, "player-profile-photo-img");
+
+    loadSeasonAverages(player, playerGames, content, token);
+}
+
+
+/*
+    Points, rebounds, assists and turnovers need fuller game
+    data than the fantasy points cache keeps for older games.
+    Only this player's own games are fetched (about one per
+    round), after the rest of the profile is already showing.
+*/
+async function loadSeasonAverages(player, playerGames, content, token) {
+    const slot = content.querySelector(".js-profile-averages");
+
+    if (!slot || !playerGames.length) return;
+
+    let summaries;
+
+    try {
+        summaries = await getGameSummaries(
+            playerGames.map(game => ({ gameCode: game.gameCode, season: game.season })),
+            null,
+            { needStats: true }
+        );
+    }
+    catch (error) {
+        console.error("Error loading season averages:", error);
+
+        if (token !== openToken) return;
+
+        slot.innerHTML = `
+            <div class="player-profile-loading">
+                Couldn't load averages.
+                <button class="retry-button" type="button">Retry</button>
+            </div>
+        `;
+
+        slot.querySelector(".retry-button").addEventListener("click", () => {
+            slot.innerHTML = `<div class="player-profile-loading">Loading averages…</div>`;
+
+            loadSeasonAverages(player, playerGames, content, token);
+        });
+
+        return;
+    }
+
+    if (token !== openToken) return;
+
+    slot.innerHTML = renderSeasonAverages(getPlayerGames(player, summaries));
 }
 
 
@@ -199,6 +248,7 @@ function getPlayerGames(player, summaries) {
 
             return {
                 round: getGameRound(summary.gameCode),
+                season: summary.season,
                 gameCode: summary.gameCode,
                 live: summary.live,
                 team: stats.team,
@@ -310,7 +360,15 @@ function renderStats(playerGames, round) {
             ${row}
         </div>
 
-        ${renderSeasonAverages(playerGames)}
+        ${playerGames.length ? `
+            <div class="player-profile-label player-profile-averages-title">
+                SEASON AVERAGES
+            </div>
+
+            <div class="js-profile-averages">
+                <div class="player-profile-loading">Loading averages…</div>
+            </div>
+        ` : ""}
     `;
 }
 
@@ -330,10 +388,6 @@ function renderSeasonAverages(playerGames) {
     ];
 
     return `
-        <div class="player-profile-label player-profile-averages-title">
-            SEASON AVERAGES
-        </div>
-
         <div class="player-profile-averages">
             ${stats.map(([label, value]) => `
                 <div class="player-profile-stat">

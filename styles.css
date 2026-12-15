@@ -7143,6 +7143,21 @@ body {
 }
 
 
+/* ---------- Top Players: season panel ---------- */
+
+.top-players-season-note {
+    margin: -4px 0 14px;
+
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.top-players-swipe .swipe-tabs {
+    margin-bottom: 20px;
+}
+
+
 /* ---------- Less motion when asked ---------- */
 
 @media (prefers-reduced-motion: reduce) {
