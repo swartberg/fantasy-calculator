@@ -1,6 +1,6 @@
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=32";
-import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=32";
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=32";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=33";
+import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=33";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=33";
 
 let modal = null;
 
@@ -76,7 +76,7 @@ async function openPlayerProfile(player, round) {
             if (token === openToken && loading) {
                 loading.textContent = `Loading season… ${Math.round(loaded / total * 100)}%`;
             }
-        });
+        }, { needStats: true });
     }
     catch (error) {
         console.error("Error loading player profile:", error);
@@ -203,7 +203,11 @@ function getPlayerGames(player, summaries) {
                 live: summary.live,
                 team: stats.team,
                 opponent,
-                fpts: Number(stats.fpts) || 0
+                fpts: Number(stats.fpts) || 0,
+                points: Number(stats.points) || 0,
+                rebounds: Number(stats.rebounds) || 0,
+                assists: Number(stats.assists) || 0,
+                turnovers: Number(stats.turnovers) || 0
             };
         })
         .filter(Boolean)
@@ -304,6 +308,39 @@ function renderStats(playerGames, round) {
 
         <div class="player-profile-games js-profile-games">
             ${row}
+        </div>
+
+        ${renderSeasonAverages(playerGames)}
+    `;
+}
+
+
+// Per-game season averages: points, rebounds, assists, turnovers
+function renderSeasonAverages(playerGames) {
+    if (!playerGames.length) return "";
+
+    const average = key =>
+        playerGames.reduce((total, game) => total + game[key], 0) / playerGames.length;
+
+    const stats = [
+        ["PTS", average("points")],
+        ["REB", average("rebounds")],
+        ["AST", average("assists")],
+        ["TO", average("turnovers")]
+    ];
+
+    return `
+        <div class="player-profile-label player-profile-averages-title">
+            SEASON AVERAGES
+        </div>
+
+        <div class="player-profile-averages">
+            ${stats.map(([label, value]) => `
+                <div class="player-profile-stat">
+                    <strong data-count-to="${value}">${value.toFixed(1)}</strong>
+                    <span>${label}</span>
+                </div>
+            `).join("")}
         </div>
     `;
 }

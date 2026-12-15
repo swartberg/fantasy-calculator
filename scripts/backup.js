@@ -1,4 +1,4 @@
-import { exportTeams, importTeams, getSavedRounds } from "./my-team.js?v=32";
+import { exportTeams, importTeams, getSavedRounds } from "./my-team.js?v=33";
 
 
 /* =========================

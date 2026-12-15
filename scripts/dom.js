@@ -1,22 +1,24 @@
-import { fetchAndUpdate } from "./api-stats.js?v=32";
+import { fetchAndUpdate } from "./api-stats.js?v=33";
 
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=32";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=33";
 
-import { gameSelect, getSeasonRound } from "./game-selector.js?v=32";
+import { gameSelect, getSeasonRound } from "./game-selector.js?v=33";
 
-import { setupPlayerSearch } from "./player-search.js?v=32";
+import { showToast, displayName } from "./toast.js?v=33";
 
-import { setupPlayerProfile } from "./player-profile.js?v=32";
+import { setupPlayerSearch } from "./player-search.js?v=33";
 
-import { setupTopPlayers } from "./top-players.js?v=32";
+import { setupPlayerProfile } from "./player-profile.js?v=33";
 
-import { setupSeasonOverview } from "./season-overview.js?v=32";
+import { setupTopPlayers } from "./top-players.js?v=33";
 
-import { setupBackup } from "./backup.js?v=32";
+import { setupSeasonOverview } from "./season-overview.js?v=33";
 
-import { setupInjuries } from "./injuries.js?v=32";
+import { setupBackup } from "./backup.js?v=33";
 
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=32";
+import { setupInjuries } from "./injuries.js?v=33";
+
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=33";
 
 
 
@@ -60,7 +62,7 @@ import {
 
     MAX_BENCH
 
-} from "./my-team.js?v=32";
+} from "./my-team.js?v=33";
 
 
 
@@ -1087,6 +1089,13 @@ async function getStats(gameCode) {
 
                             return;
 
+                        }
+
+                        // Full team: the newest player made way
+                        if (added.replaced) {
+                            showToast(`${displayName(player.Name)} replaced ${displayName(added.replaced.name)}`);
+
+                            syncGameTableSelection();
                         }
 
 

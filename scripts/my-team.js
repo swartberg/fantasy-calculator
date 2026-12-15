@@ -70,6 +70,13 @@ export function getMyTeam(round) {
    ADD PLAYER
 ========================= */
 
+/*
+    Adds a player to the first open spot: starters, then
+    6th man, then bench. Returns false when the round is
+    locked or the player is already in, otherwise
+    { added: true, replaced } where replaced is the player
+    who made way on a full team (or null).
+*/
 export function addPlayer(round, player) {
 
     const teams = getAllTeams();
@@ -124,6 +131,13 @@ export function addPlayer(round, player) {
         3. 4 regular bench players
     */
 
+    /*
+        Team full: the newest player makes way. The new player
+        takes the most recently added player's place and role
+        (not the captaincy, which stays a deliberate pick).
+    */
+    let replaced = null;
+
     if (starters < MAX_STARTERS) {
         role = "starter";
 
@@ -134,7 +148,13 @@ export function addPlayer(round, player) {
         role = "bench";
 
     } else {
-        return false;
+        const players = teams[round].players;
+
+        replaced = players[players.length - 1];
+
+        role = replaced.role;
+
+        players.pop();
     }
 
     teams[round].players.push({
@@ -147,7 +167,8 @@ export function addPlayer(round, player) {
 
     saveAllTeams(teams);
 
-    return true;
+    // Truthy for callers that only check success
+    return { added: true, replaced };
 }
 
 

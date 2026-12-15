@@ -3,12 +3,20 @@ import {
     SEASON_CODE,
     ROUNDS_PER_SEASON,
     SCORING_VERSION
-} from "./api-stats.js?v=32";
+} from "./api-stats.js?v=33";
 
 // Includes the scoring version, so a rules change recalculates cached games
 const CACHE_PREFIX = `fantasyGame_s${SCORING_VERSION}_`;
 
 removeOutdatedGames();
+
+/*
+    Summary layout. Format 2 added rebounds, assists and
+    turnovers. Older cached games are still fine for fantasy
+    points; they're only fetched again when full stats are
+    needed (the player profile), so nothing reloads at once.
+*/
+const SUMMARY_FORMAT = 2;
 
 // Parallel requests when loading many games at once
 const BATCH_SIZE = 10;
@@ -27,12 +35,12 @@ const BATCH_SIZE = 10;
     Finished games never change, so they're kept
     in localStorage and only fetched once.
 */
-export async function getGameSummary(gameCode, season = SEASON_CODE) {
+export async function getGameSummary(gameCode, season = SEASON_CODE, { needStats = false } = {}) {
     const cacheKey = `${CACHE_PREFIX}${season}_${gameCode}`;
 
     const cached = readCache(cacheKey);
 
-    if (cached) return cached;
+    if (cached && (!needStats || cached.format >= SUMMARY_FORMAT)) return cached;
 
     const { ok, result } = await fetchGameResult(gameCode, season);
 
@@ -45,6 +53,7 @@ export async function getGameSummary(gameCode, season = SEASON_CODE) {
     }
 
     const summary = {
+        format: SUMMARY_FORMAT,
         season,
         gameCode,
         live: result.Live === true,
@@ -54,7 +63,10 @@ export async function getGameSummary(gameCode, season = SEASON_CODE) {
             name: player.Name,
             team: player.Team,
             fpts: player.Fantasy_Points,
-            points: player.Points
+            points: player.Points,
+            rebounds: player.Rebounds,
+            assists: player.Assists,
+            turnovers: player.Turnovers
         }))
     };
 
@@ -71,14 +83,14 @@ export async function getGameSummary(gameCode, season = SEASON_CODE) {
     Games with no data are left out. Throws if any
     game couldn't be loaded.
 */
-export async function getGameSummaries(games, onProgress) {
+export async function getGameSummaries(games, onProgress, options) {
     const summaries = [];
 
     for (let i = 0; i < games.length; i += BATCH_SIZE) {
         const batch = games.slice(i, i + BATCH_SIZE);
 
         const results = await Promise.all(
-            batch.map(({ gameCode, season }) => getGameSummary(gameCode, season))
+            batch.map(({ gameCode, season }) => getGameSummary(gameCode, season, options))
         );
 
         summaries.push(...results.filter(Boolean));
