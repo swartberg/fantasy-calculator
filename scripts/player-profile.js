@@ -1,6 +1,6 @@
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=33";
-import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=33";
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=33";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=34";
+import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=34";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=34";
 
 let modal = null;
 

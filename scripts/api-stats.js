@@ -608,6 +608,7 @@ function parsePlayByPlay(data) {
             Rebounds: p.stats.total_rebounds,
             Assists: p.stats.assists,
             Turnovers: p.stats.turnovers,
+            Fouls: p.stats.fouls,
 
             Fantasy_Points: p.fantasy
         })),

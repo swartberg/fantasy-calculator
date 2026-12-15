@@ -1,24 +1,24 @@
-import { fetchAndUpdate } from "./api-stats.js?v=33";
+import { fetchAndUpdate } from "./api-stats.js?v=34";
 
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=33";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=34";
 
-import { gameSelect, getSeasonRound } from "./game-selector.js?v=33";
+import { gameSelect, getSeasonRound } from "./game-selector.js?v=34";
 
-import { showToast, displayName } from "./toast.js?v=33";
+import { showToast, displayName } from "./toast.js?v=34";
 
-import { setupPlayerSearch } from "./player-search.js?v=33";
+import { setupPlayerSearch } from "./player-search.js?v=34";
 
-import { setupPlayerProfile } from "./player-profile.js?v=33";
+import { setupPlayerProfile } from "./player-profile.js?v=34";
 
-import { setupTopPlayers } from "./top-players.js?v=33";
+import { setupTopPlayers } from "./top-players.js?v=34";
 
-import { setupSeasonOverview } from "./season-overview.js?v=33";
+import { setupSeasonOverview } from "./season-overview.js?v=34";
 
-import { setupBackup } from "./backup.js?v=33";
+import { setupBackup } from "./backup.js?v=34";
 
-import { setupInjuries } from "./injuries.js?v=33";
+import { setupInjuries } from "./injuries.js?v=34";
 
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=33";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=34";
 
 
 
@@ -62,7 +62,7 @@ import {
 
     MAX_BENCH
 
-} from "./my-team.js?v=33";
+} from "./my-team.js?v=34";
 
 
 
@@ -827,6 +827,19 @@ async function getStats(gameCode) {
 
 
 
+                    </div>
+
+
+
+                    <!-- Personal fouls; 4 is foul trouble, 5 fouled out -->
+                    <div class="player-pf stat-pair ${
+                        player.Fouls >= 5
+                            ? "is-fouled-out"
+                            : player.Fouls >= 4 ? "is-foul-trouble" : ""
+                    }">
+                        <span class="stat-label">PF</span>
+
+                        <span class="js-stat">${player.Fouls ?? 0}</span>
                     </div>
 
 

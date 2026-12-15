@@ -1,5 +1,5 @@
-import { getGameSummaries, getRoundGames } from "./season-games.js?v=33";
-import { getMyTeam, getPointsMultiplier } from "./my-team.js?v=33";
+import { getGameSummaries, getRoundGames } from "./season-games.js?v=34";
+import { getMyTeam, getPointsMultiplier } from "./my-team.js?v=34";
 
 // Best lineup shape: captain + 4 starters, 6th man, 4 bench
 const LINEUP = [

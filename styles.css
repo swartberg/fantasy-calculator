@@ -7113,6 +7113,36 @@ body {
 }
 
 
+/* ---------- Personal fouls in the box score ---------- */
+
+/* 4 fouls: one away from fouling out; 5: out of the game */
+.player-pf.is-foul-trouble .js-stat,
+.player-pf.is-foul-trouble .stat-label {
+    color: var(--accent);
+}
+
+.player-pf.is-fouled-out .js-stat,
+.player-pf.is-fouled-out .stat-label {
+    color: var(--danger);
+}
+
+.player-stats .player-pf.is-foul-trouble .js-stat,
+.player-stats .player-pf.is-fouled-out .js-stat {
+    font-weight: 800;
+}
+
+
+/* Narrow phones: the stat line wraps instead of being cut off */
+@media (max-width: 360px) {
+    .player-stats,
+    .player-stats.player-stats {
+        flex-wrap: wrap;
+        row-gap: 2px;
+        white-space: normal;
+    }
+}
+
+
 /* ---------- Less motion when asked ---------- */
 
 @media (prefers-reduced-motion: reduce) {
