@@ -1,0 +1,56 @@
+# Builds data/season.json (every finished game of the season with
+# each player's stats and fantasy points) twice a day with
+# .github/scripts/build-season.mjs, and commits it when new games
+# were added. The app reads this file instead of requesting every
+# game from the EuroLeague feed.
+name: Season data
+
+on:
+  schedule:
+    # 05:41 and 17:41 UTC: the morning run picks up last night's games
+    - cron: "41 5,17 * * *"
+  workflow_dispatch:
+  # TEMPORARY: one real-data test run from the working branch
+  push:
+    branches:
+      - claude/repo-access-check-bdxzsk
+    paths:
+      - .github/scripts/build-season.mjs
+      - .github/workflows/season-data.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: season-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # Node 22 loads the app's scripts/api-stats.js as a module directly
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build season data
+        run: node .github/scripts/build-season.mjs
+
+      - name: Commit changes
+        run: |
+          git add data/season.json
+          if git diff --cached --quiet; then
+            echo "Season data unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update season data"
+          # Other jobs (injury report, photos) may have pushed meanwhile
+          git pull --rebase
+          git push

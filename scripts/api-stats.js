@@ -142,7 +142,7 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
     In a browser (or if the plugin fails) it's a plain fetch.
 */
 async function httpGet(url) {
-    const capacitor = window.Capacitor;
+    const capacitor = typeof window !== "undefined" ? window.Capacitor : undefined;
 
     if (capacitor?.isNativePlatform?.()) {
         try {
@@ -315,7 +315,12 @@ export async function fetchAndUpdate(gameCode, seasonCode = SEASON_CODE) {
 }
 
 
-function parsePlayByPlay(data) {
+/*
+    Players' stats and fantasy points from a game's play-by-play.
+    Exported for the season data job, which scores games with
+    exactly the same rules as the app.
+*/
+export function parsePlayByPlay(data) {
     const players = {};
 
     let gameTime = data.ActualQuarter;
@@ -620,7 +625,10 @@ function parsePlayByPlay(data) {
 }
 
 
-window.fetchAndUpdate = fetchAndUpdate;
+// Browser only; the season data job imports this file in Node
+if (typeof window !== "undefined") {
+    window.fetchAndUpdate = fetchAndUpdate;
+}
 
 
 /*
