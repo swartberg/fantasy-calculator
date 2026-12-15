@@ -3,7 +3,7 @@ import {
     SEASON_CODE,
     ROUNDS_PER_SEASON,
     SCORING_VERSION
-} from "./api-stats.js?v=35";
+} from "./api-stats.js?v=36";
 
 // Includes the scoring version, so a rules change recalculates cached games
 const CACHE_PREFIX = `fantasyGame_s${SCORING_VERSION}_`;
@@ -17,6 +17,26 @@ removeOutdatedGames();
     needed (the player profile), so nothing reloads at once.
 */
 const SUMMARY_FORMAT = 2;
+
+/*
+    Season data file: every finished game of the season with
+    each player's stats, built twice a day on GitHub by
+    .github/scripts/build-season.mjs. Finished games in it need
+    no request to the EuroLeague feed at all. GitHub's copy is
+    up to date right after each run; the site's own copy is the
+    fallback. If neither loads, games are fetched as before.
+*/
+const SEASON_DATA_URLS = [
+    "https://raw.githubusercontent.com/swartberg/fantasy-calculator/main/data/season.json",
+    "data/season.json"
+];
+
+const SEASON_DATA_FORMAT = 1;
+
+// Don't hold the app up for a slow download
+const SEASON_DATA_TIMEOUT = 6000;
+
+let seasonDataPromise = null;
 
 // Parallel requests when loading many games at once
 const BATCH_SIZE = 10;
@@ -36,6 +56,13 @@ const BATCH_SIZE = 10;
     in localStorage and only fetched once.
 */
 export async function getGameSummary(gameCode, season = SEASON_CODE, { needStats = false } = {}) {
+    // Finished games from the season data file need no request
+    if (season === SEASON_CODE) {
+        const stored = await getStoredGame(gameCode);
+
+        if (stored) return stored;
+    }
+
     const cacheKey = `${CACHE_PREFIX}${season}_${gameCode}`;
 
     const cached = readCache(cacheKey);
@@ -236,6 +263,102 @@ async function getRoundState(round) {
     }
 
     return roundStates.get(round);
+}
+
+
+/* =========================
+   SEASON DATA FILE
+========================= */
+
+// A finished game from the season data file, as a summary, or null
+async function getStoredGame(gameCode) {
+    const data = await loadSeasonData();
+
+    const game = data?.games.get(Number(gameCode));
+
+    if (!game) return null;
+
+    const field = name => data.fields.indexOf(name);
+
+    const index = {
+        id: field("id"),
+        name: field("name"),
+        team: field("team"),
+        fpts: field("fpts"),
+        points: field("points"),
+        rebounds: field("rebounds"),
+        assists: field("assists"),
+        turnovers: field("turnovers")
+    };
+
+    return {
+        format: SUMMARY_FORMAT,
+        season: SEASON_CODE,
+        gameCode: Number(gameCode),
+        live: false,
+        quarter: null,
+        players: game.players.map(player => ({
+            id: String(player[index.id]),
+            name: player[index.name],
+            team: player[index.team],
+            fpts: player[index.fpts],
+            points: player[index.points],
+            rebounds: player[index.rebounds],
+            assists: player[index.assists],
+            turnovers: player[index.turnovers]
+        }))
+    };
+}
+
+
+// The season data file, loaded once: { fields, games: Map } or null
+function loadSeasonData() {
+    if (!seasonDataPromise) {
+        seasonDataPromise = fetchSeasonData();
+    }
+
+    return seasonDataPromise;
+}
+
+
+async function fetchSeasonData() {
+    for (const url of SEASON_DATA_URLS) {
+        const controller = new AbortController();
+
+        const timer = setTimeout(() => controller.abort(), SEASON_DATA_TIMEOUT);
+
+        try {
+            const response = await fetch(url, { cache: "no-cache", signal: controller.signal });
+
+            if (!response.ok) continue;
+
+            const file = await response.json();
+
+            // Another season or older scoring rules: don't use it
+            if (
+                file.format !== SEASON_DATA_FORMAT ||
+                file.season !== SEASON_CODE ||
+                file.scoringVersion !== SCORING_VERSION ||
+                !Array.isArray(file.fields) ||
+                !file.games
+            ) {
+                continue;
+            }
+
+            return {
+                fields: file.fields,
+                games: new Map(Object.entries(file.games).map(([code, game]) => [Number(code), game]))
+            };
+        }
+        catch (error) {
+            // Try the next copy
+        }
+        finally {
+            clearTimeout(timer);
+        }
+    }
+
+    return null;
 }
 
 

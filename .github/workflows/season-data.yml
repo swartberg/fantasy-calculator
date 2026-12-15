@@ -10,13 +10,6 @@ on:
     # 05:41 and 17:41 UTC: the morning run picks up last night's games
     - cron: "41 5,17 * * *"
   workflow_dispatch:
-  # TEMPORARY: one real-data test run from the working branch
-  push:
-    branches:
-      - claude/repo-access-check-bdxzsk
-    paths:
-      - .github/scripts/build-season.mjs
-      - .github/workflows/season-data.yml
 
 permissions:
   contents: write

@@ -1,5 +1,5 @@
-import { TEAM_ABB } from "./teams.js?v=35";
-import { findCurrentRound, getGameSummary } from "./season-games.js?v=35";
+import { TEAM_ABB } from "./teams.js?v=36";
+import { findCurrentRound, getGameSummary } from "./season-games.js?v=36";
 
 const ROUND_COUNT = 38;
 

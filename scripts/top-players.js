@@ -1,7 +1,7 @@
-import { TEAM_ABB } from "./teams.js?v=35";
-import { isPlayerSelected, getMyTeam } from "./my-team.js?v=35";
-import { getGameSummaries, getRoundGames } from "./season-games.js?v=35";
-import { getBestLineup, scoreTeam } from "./round-scores.js?v=35";
+import { TEAM_ABB } from "./teams.js?v=36";
+import { isPlayerSelected, getMyTeam } from "./my-team.js?v=36";
+import { getGameSummaries, getRoundGames } from "./season-games.js?v=36";
+import { getBestLineup, scoreTeam } from "./round-scores.js?v=36";
 
 // Role tags for the best possible lineup
 const ROLE_TAGS = {

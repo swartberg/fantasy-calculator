@@ -1,6 +1,6 @@
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=35";
-import { getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=35";
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=35";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=36";
+import { getGameSummary, getGameSummaries, getRoundGames, getGameRound } from "./season-games.js?v=36";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=36";
 
 let modal = null;
 
@@ -137,19 +137,19 @@ async function loadSeasonAverages(player, playerGames, content, token) {
 
     if (!slot || !playerGames.length) return;
 
-    let summaries;
+    // Each game on its own, so one failed game doesn't block the rest
+    const results = await Promise.allSettled(
+        playerGames.map(game => getGameSummary(game.gameCode, game.season, { needStats: true }))
+    );
 
-    try {
-        summaries = await getGameSummaries(
-            playerGames.map(game => ({ gameCode: game.gameCode, season: game.season })),
-            null,
-            { needStats: true }
-        );
-    }
-    catch (error) {
-        console.error("Error loading season averages:", error);
+    const summaries = results
+        .filter(result => result.status === "fulfilled" && result.value)
+        .map(result => result.value);
 
-        if (token !== openToken) return;
+    if (token !== openToken) return;
+
+    if (!summaries.length) {
+        console.error("Error loading season averages:", results.find(result => result.status === "rejected")?.reason);
 
         slot.innerHTML = `
             <div class="player-profile-loading">
@@ -167,9 +167,11 @@ async function loadSeasonAverages(player, playerGames, content, token) {
         return;
     }
 
-    if (token !== openToken) return;
+    const missing = playerGames.length - summaries.length;
 
-    slot.innerHTML = renderSeasonAverages(getPlayerGames(player, summaries));
+    slot.innerHTML = renderSeasonAverages(getPlayerGames(player, summaries)) + (missing
+        ? `<div class="player-profile-sub player-profile-averages-note">Based on ${summaries.length} of ${playerGames.length} games; ${missing} couldn't be loaded.</div>`
+        : "");
 }
 
 
