@@ -1,22 +1,22 @@
-import { fetchAndUpdate } from "./api-stats.js?v=31";
+import { fetchAndUpdate } from "./api-stats.js?v=32";
 
-import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=31";
+import { TEAM_NAMES, TEAM_ABB } from "./teams.js?v=32";
 
-import { gameSelect } from "./game-selector.js?v=31";
+import { gameSelect, getSeasonRound } from "./game-selector.js?v=32";
 
-import { setupPlayerSearch } from "./player-search.js?v=31";
+import { setupPlayerSearch } from "./player-search.js?v=32";
 
-import { setupPlayerProfile } from "./player-profile.js?v=31";
+import { setupPlayerProfile } from "./player-profile.js?v=32";
 
-import { setupTopPlayers } from "./top-players.js?v=31";
+import { setupTopPlayers } from "./top-players.js?v=32";
 
-import { setupSeasonOverview } from "./season-overview.js?v=31";
+import { setupSeasonOverview } from "./season-overview.js?v=32";
 
-import { setupBackup } from "./backup.js?v=31";
+import { setupBackup } from "./backup.js?v=32";
 
-import { setupInjuries } from "./injuries.js?v=31";
+import { setupInjuries } from "./injuries.js?v=32";
 
-import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=31";
+import { loadPlayerPhoto, PHOTO_PLACEHOLDER } from "./player-photo.js?v=32";
 
 
 
@@ -40,6 +40,12 @@ import {
 
     unlockRound,
 
+    copyPreviousTeam,
+
+    startEmptyRound,
+
+    getSavedRounds,
+
     getTeamCounts,
 
     setCaptain,
@@ -54,7 +60,7 @@ import {
 
     MAX_BENCH
 
-} from "./my-team.js?v=31";
+} from "./my-team.js?v=32";
 
 
 
@@ -1380,6 +1386,32 @@ function getCurrentRound() {
 
 
 
+/* =========================
+   PRELOAD PREVIOUS TEAM
+========================= */
+
+/*
+    Copies the latest earlier team into the round the season
+    is on (or, before that's known, the round right after the
+    last team). Browsing past or future rounds doesn't fill
+    them, and a round that was ever touched is left alone.
+*/
+function preloadPreviousTeam(round) {
+    const seasonRound = getSeasonRound();
+
+    const lastTeamRound = Math.max(0, ...getSavedRounds());
+
+    const isPlayableRound = seasonRound !== null
+        ? round === seasonRound
+        : round === lastTeamRound + 1;
+
+    if (isPlayableRound) {
+        copyPreviousTeam(round);
+    }
+}
+
+
+
 async function renderMyTeam() {
 
 
@@ -1411,6 +1443,11 @@ async function renderMyTeam() {
         getCurrentRound();
 
 
+
+
+
+    // The season's new round starts as a copy of the last team
+    preloadPreviousTeam(round);
 
 
 
@@ -1774,6 +1811,14 @@ function renderMyTeamHTML(
 
         ${locked ? `<div class="my-team-locked-banner">TEAM LOCKED</div>` : ""}
 
+        ${!locked && getMyTeam(round).copiedFrom ? `
+            <div class="my-team-copied-note">
+                <span>Copied your round ${getMyTeam(round).copiedFrom} team. Make any changes, then save.</span>
+
+                <button class="my-team-start-empty js-start-empty" type="button">Start empty</button>
+            </div>
+        ` : ""}
+
 
 
         <!-- Starters and bench are side-by-side panels: tap a button or swipe -->
@@ -1905,6 +1950,14 @@ function renderMyTeamHTML(
 
 
     setupMyTeamPlayerEvents(round, locked);
+
+    container.querySelector(".js-start-empty")?.addEventListener("click", () => {
+        if (!window.confirm(`Remove the copied players and build round ${round} from scratch?`)) return;
+
+        startEmptyRound(round);
+
+        renderMyTeam();
+    });
 
 
 

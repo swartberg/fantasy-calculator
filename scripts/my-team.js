@@ -211,6 +211,11 @@ export function removePlayer(round, playerId) {
                 String(playerId)
         );
 
+    // Emptied out: it's no longer a copy of an earlier team
+    if (!teams[round].players.length) {
+        delete teams[round].copiedFrom;
+    }
+
     saveAllTeams(teams);
 
     return true;
@@ -630,6 +635,9 @@ export function finalizeRound(round) {
 
     teams[round].finalized = true;
 
+    // Saved: no longer just a copy
+    delete teams[round].copiedFrom;
+
     saveAllTeams(teams);
 
     return true;
@@ -669,6 +677,65 @@ export function isRoundFinalized(round) {
     const team = getMyTeam(round);
 
     return team.finalized === true;
+}
+
+
+/* =========================
+   COPY PREVIOUS TEAM
+========================= */
+
+/*
+    Fills a round with the latest earlier team (same players,
+    roles and captain) so it doesn't have to be rebuilt every
+    round. Only a round that has never been touched is filled:
+    once a round has a record, even an empty one (all players
+    removed, or "Start empty"), it is left alone.
+
+    The copy starts unlocked and remembers where it came from.
+    Games differ per round, so each player's game is looked
+    up again. Returns the round copied from, or null.
+*/
+export function copyPreviousTeam(round) {
+    const teams = getAllTeams();
+
+    if (teams[round]) return null;
+
+    const previousRound = Object.keys(teams)
+        .map(Number)
+        .filter(saved => saved > 0 && saved < round && teams[saved]?.players?.length)
+        .sort((a, b) => b - a)[0];
+
+    if (!previousRound) return null;
+
+    teams[round] = {
+        finalized: false,
+        copiedFrom: previousRound,
+        players: teams[previousRound].players.map(player => ({
+            ...player,
+            gameCode: null
+        }))
+    };
+
+    saveAllTeams(teams);
+
+    return previousRound;
+}
+
+
+// Throw away a copied team and keep the round empty for good
+export function startEmptyRound(round) {
+    const teams = getAllTeams();
+
+    if (teams[round]?.finalized) return false;
+
+    teams[round] = {
+        players: [],
+        finalized: false
+    };
+
+    saveAllTeams(teams);
+
+    return true;
 }
 
 

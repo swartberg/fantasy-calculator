@@ -1,5 +1,5 @@
-import { getSavedRounds } from "./my-team.js?v=31";
-import { getMyRoundScore } from "./round-scores.js?v=31";
+import { getSavedRounds } from "./my-team.js?v=32";
+import { getMyRoundScore } from "./round-scores.js?v=32";
 
 // Ignore results of a render that a newer one replaced
 let renderToken = 0;
