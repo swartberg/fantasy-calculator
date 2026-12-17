@@ -18,7 +18,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Included in 12-man roster in Round 17 after DNP in Rounds 1-16 (coach's decision)"
+      "comment": "DNP in Rounds 1-17 (coach's decision)"
     },
     {
       "name": "Mike James",
@@ -36,7 +36,7 @@
       "status": "expected",
       "label": "Expected",
       "round": "Round 18",
-      "comment": "Played 1min in Round 17 after DNP in Rounds 1-16 (coach's decision)"
+      "comment": "Played 1 minute in Round 17 after DNP in Rounds 1-16 (coach's decision)"
     },
     {
       "name": "Collin Malcolm",
@@ -45,7 +45,7 @@
       "status": "out",
       "label": "Out",
       "round": "Round 18",
-      "comment": "Tore right hamstring in Round 16. Set to miss 4-6 weeks."
+      "comment": "Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11)"
     },
     {
       "name": "David Mutaf",
@@ -72,7 +72,7 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 18",
-      "comment": "DNP in Rounds 12-17 (coach's decision). Played in the domestic league (12.13)"
+      "comment": "DNP in Rounds 12-17 (coach's decision)"
     },
     {
       "name": "Devin Booker",
@@ -105,10 +105,10 @@
       "name": "Ze'rik Onyema",
       "teamName": "Armani Olimpia Milan",
       "team": "MIL",
-      "status": "expected",
-      "label": "Expected",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Being included in 12-man roster in Rounds 15-17 but DNP (coach's decision). Played in the domestic league (12.13)"
+      "comment": "Was included in 12-man roster in Rounds 15-17 but DNP (coach's decision)"
     },
     {
       "name": "Alec Peters",
@@ -117,7 +117,7 @@
       "status": "ready",
       "label": "Ready",
       "round": "Round 18",
-      "comment": "Played 6min in Round 17 after DNP in Rounds 14-16 (hip/psoas muscle injury)."
+      "comment": "Played 6 minutes in Round 17 after DNP in Rounds 14-16 (hip/psoas muscle injury)."
     },
     {
       "name": "Dain Dainja",
@@ -177,10 +177,10 @@
       "name": "Yagiz Aksu",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "expected",
-      "label": "Expected",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Included in 12-man roster in Round 17 after DNP in Rounds 1-16 (coach's decision)"
+      "comment": "DNP in Rounds 1-17 (coach's decision)"
     },
     {
       "name": "Metecan Birsen",
@@ -231,8 +231,8 @@
       "name": "Patrick Baldwin Jr.",
       "teamName": "Crvena zvezda Meridianbet",
       "team": "RED",
-      "status": "expected",
-      "label": "Expected",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
       "comment": "Included in 12-man roster in Round 17, but DNP, after DNP in Round 16 (coach's decision) following playing 6 minutes in Round 15 and DNP in Round 14."
     },
@@ -447,10 +447,10 @@
       "name": "Vasilije Micic",
       "teamName": "Hapoel IBI Tel Aviv",
       "team": "HTA",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
-      "comment": "Currently in Belgrade after DNP in Round 16 due to conflict with Itoudis, per Israeli media. DNP in the domestic league (12.12)"
+      "comment": "Returned to Israel after DNP in Rounds 16-17 due to conflict with Itoudis, per Israeli media."
     },
     {
       "name": "Guy Palatin",
@@ -540,7 +540,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Ruled out for Round 17 (hamstring injury)"
+      "comment": "DNP in Round 17 (hamstring injury)"
     },
     {
       "name": "Jae Crowder",
@@ -549,7 +549,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Ruled out for Round 17 after DNP in Rounds 15-16 (undisclosed)"
+      "comment": "DNP in Rounds 15-17 (undisclosed)"
     },
     {
       "name": "Patrick Mills",
@@ -558,14 +558,14 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Ruled out for Round 17 after DNP in Rounds 15-16 (traveled to US)"
+      "comment": "DNP in Rounds 15-17 (traveled to US)"
     },
     {
       "name": "Yves Pons",
       "teamName": "LDLC ASVEL Villeurbanne",
       "team": "ASV",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
       "comment": "Suffered a severe left ankle sprain during the domestic league game, expected to be sidelined for several weeks (12.07)"
     },
@@ -585,7 +585,7 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster after DNP in Rounds 10-16 (coach's decision)"
+      "comment": "DNP in Rounds 10-17 (coach's decision)"
     },
     {
       "name": "Shane Hunter",
@@ -600,10 +600,10 @@
       "name": "Gur Lavi",
       "teamName": "Maccabi Rapyd Tel Aviv",
       "team": "TEL",
-      "status": "out",
-      "label": "Out",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster (coach's decision)"
+      "comment": "DNP in Round 17 (coach's decision)"
     },
     {
       "name": "Gabriel Lundberg",
@@ -627,17 +627,17 @@
       "name": "Georgios Bourneles",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster in Rounds 1-16 (coach's decision). DNP in the domestic league (12.13)"
+      "comment": "DNP in Rounds 1-16 (coach's decision)"
     },
     {
       "name": "Tyler Dorsey",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 18",
       "comment": "Didn't travel with the team in Round 17"
     },
@@ -645,17 +645,17 @@
       "name": "Antonios Karagiannidis",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 18",
-      "comment": "DNP in Rounds 1-17 (coach's decision). DNP in the domestic league (12.13)"
+      "comment": "DNP in Rounds 1-17 (coach's decision)"
     },
     {
       "name": "Shaquielle McKissic",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 18",
       "comment": "New signing (12.15)"
     },
@@ -669,13 +669,22 @@
       "comment": "Underwent a left knee meniscus injury, expected to be sidelined until the end of April."
     },
     {
+      "name": "Kostas Papanikolaou",
+      "teamName": "Olympiacos",
+      "team": "OLY",
+      "status": "out",
+      "label": "Out",
+      "round": "Round 18",
+      "comment": "Set to miss Round 18 due to illness (tested positive for COVID-19)"
+    },
+    {
       "name": "George Papas",
       "teamName": "Olympiacos",
       "team": "OLY",
       "status": "out",
       "label": "Out",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster in Rounds 1-17 (coach's decision). DNP in the domestic league (12.13)"
+      "comment": "DNP in Rounds 1-17 (coach's decision)"
     },
     {
       "name": "Aleksandr Vezenkov",
@@ -711,7 +720,7 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster in Round 17 after being ruled out for Round 16 (concussion) following DNP in Rounds 9-15 (coach's decision). DNP in the domestic l"
+      "comment": "DNP in Rounds 9-17"
     },
     {
       "name": "Konstantinos Mitoglou",
@@ -738,7 +747,7 @@
       "status": "out",
       "label": "Out",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster in Rounds 1-17 (coach's decision)"
+      "comment": "DNP in Rounds 1-17 (coach's decision)"
     },
     {
       "name": "Rodrigue Beaubois",
@@ -765,7 +774,7 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Suffering a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13)"
+      "comment": "Suffered a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13)"
     },
     {
       "name": "Maozinha Pereira",
@@ -783,7 +792,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Not in 12-man roster in Round 17 (undisclosed)"
+      "comment": "DNP in Round 17 (undisclosed)"
     },
     {
       "name": "Mitar Bosnjakovic",
@@ -798,10 +807,19 @@
       "name": "Uros Danilovic",
       "teamName": "Partizan Mozzart Bet",
       "team": "PAR",
-      "status": "out",
-      "label": "Out",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster after DNP in Rounds 2-17 (coach's decision)"
+      "comment": "DNP in Rounds 2-17 (coach's decision)"
+    },
+    {
+      "name": "Robert Franks",
+      "teamName": "Partizan Mozzart Bet",
+      "team": "PAR",
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 17",
+      "comment": "DNP in Round 17 (coach's decision)"
     },
     {
       "name": "Joffrey Lauvergne",
@@ -819,7 +837,7 @@
       "status": "doubtful",
       "label": "Doubtful",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster in Round 17 (coach's decision)"
+      "comment": "DNP in Round 17 (coach's decision)"
     },
     {
       "name": "Luca Vildoza",
@@ -849,6 +867,15 @@
       "comment": "Out indefinitely with a torn ACL"
     },
     {
+      "name": "Timothe Luwawu-Cabarrot",
+      "teamName": "Real Madrid",
+      "team": "MAD",
+      "status": "out",
+      "label": "Out",
+      "round": "Round 18",
+      "comment": "Sprained right ankle"
+    },
+    {
       "name": "Gabriele Procida",
       "teamName": "Real Madrid",
       "team": "MAD",
@@ -861,10 +888,10 @@
       "name": "Olivier Sarr",
       "teamName": "Real Madrid",
       "team": "MAD",
-      "status": "out",
-      "label": "Out",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Out with foot problem. DNP in domestic league"
+      "comment": "DNP in Round 17 (foot)"
     },
     {
       "name": "Mouhamadou Gueye",
@@ -954,7 +981,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 18",
-      "comment": "Not in 12-man roster in Round 17 (undisclosed)"
+      "comment": "DNP in Round 17 (coach's decision)"
     },
     {
       "name": "Maodo Lo",
@@ -962,8 +989,8 @@
       "team": "ZAL",
       "status": "questionable",
       "label": "Uncertain",
-      "round": "Round 17",
-      "comment": "Played in Round 17 after DNP in Round 16 (coach's decision). Played in the domestic league (12.12)"
+      "round": "Round 18",
+      "comment": "Played in Round 17 after DNP in Round 16 (coach's decision)"
     },
     {
       "name": "Deividas Sirvydis",
@@ -971,9 +998,9 @@
       "team": "ZAL",
       "status": "questionable",
       "label": "Uncertain",
-      "round": "Round 17",
-      "comment": "Played in Round 17 after DNP in Rounds 8-16 (coach's decision). DNP in the domestic league (12.12)"
+      "round": "Round 18",
+      "comment": "Played in Round 17 after DNP in Rounds 8-16 (coach's decision)"
     }
   ],
-  "updatedAt": "2026-12-17T05:59:58.148Z"
+  "updatedAt": "2026-12-17T13:18:32.868Z"
 }
