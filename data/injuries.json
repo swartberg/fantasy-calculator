@@ -123,10 +123,19 @@
       "name": "Dain Dainja",
       "teamName": "Barça",
       "team": null,
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "ready",
+      "label": "Ready",
       "round": "Round 18",
-      "comment": "New signing (12.15)"
+      "comment": "Included in 12-man roster as new signing (12.15)"
+    },
+    {
+      "name": "Abdu Kone",
+      "teamName": "Barça",
+      "team": null,
+      "status": "out",
+      "label": "Out",
+      "round": "Round 18",
+      "comment": "Not included in 12-man roster (coach's decision)"
     },
     {
       "name": "Yoan Makoundou",
@@ -159,19 +168,28 @@
       "name": "Juan Nunez",
       "teamName": "Barça",
       "team": null,
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
-      "comment": "Not included in 12-man roster in Round 17 (coach's decision)"
+      "comment": "Not included in 12-man roster after DNP in Round 17 (coach's decision)"
     },
     {
       "name": "Kevin Punter",
       "teamName": "Barça",
       "team": null,
-      "status": "questionable",
-      "label": "Questionable",
+      "status": "ready",
+      "label": "Ready",
       "round": "Round 18",
-      "comment": "Will remain sidelined in Round 17 after suffering an ankle sprain in a domestic league game (11.08); Could return in Round 18"
+      "comment": "Included in 12-man roster after suffering an ankle sprain in a domestic league game (11.08)"
+    },
+    {
+      "name": "Agustin Ubal",
+      "teamName": "Barça",
+      "team": null,
+      "status": "out",
+      "label": "Out",
+      "round": "Round 18",
+      "comment": "Not included in 12-man roster (coach's decision)"
     },
     {
       "name": "Yagiz Aksu",
@@ -501,8 +519,8 @@
       "name": "Damion Baugh",
       "teamName": "Kosner Baskonia",
       "team": "BAS",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
       "comment": "Not included in 12-man roster in Round 17 (illness) after a DNP in Round 16 (coach's decision). DNP in the domestic league (12.13)"
     },
@@ -519,8 +537,8 @@
       "name": "Kenneth Faried",
       "teamName": "Kosner Baskonia",
       "team": "BAS",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "ready",
+      "label": "Ready",
       "round": "Round 18",
       "comment": "DNP in Rounds 15-17 as he continues to recover from a left thigh injury. DNP in the domestic league (12.13)"
     },
@@ -528,8 +546,8 @@
       "name": "Clement Frisch",
       "teamName": "Kosner Baskonia",
       "team": "BAS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
       "comment": "Not included in 12-man roster in Round 17 (coach's decision)"
     },
@@ -816,10 +834,10 @@
       "name": "Rodrigue Beaubois",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "ready",
+      "label": "Ready",
       "round": "Round 18",
-      "comment": "DNP in Round 16-17 (new signing).Played in the domestic league (12.13)"
+      "comment": "Included in 12-man roster after DNP in Round 16-17 (new signing).Played in the domestic league (12.13)"
     },
     {
       "name": "Nobel Boungou-Colo",
@@ -834,8 +852,8 @@
       "name": "Tyson Etienne",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
       "comment": "Suffered a fracture to the fifth finger of his right hand. DNP in the domestic league (12.13)"
     },
@@ -843,19 +861,28 @@
       "name": "Maozinha Pereira",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
-      "comment": "DNP in Rounds 15-17 (undisclosed). DNP in the domestic league (12.13)"
+      "comment": "Not included in 12-man roster after DNP in Rounds 15-17 (undisclosed). DNP in the domestic league (12.13)"
     },
     {
       "name": "Jared Rhoden",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 18",
-      "comment": "DNP in Round 17 (undisclosed)"
+      "comment": "Not included in 12-man roster after DNP in Round 17 (undisclosed)"
+    },
+    {
+      "name": "T.J. Warren",
+      "teamName": "Paris Basketball",
+      "team": "PRS",
+      "status": "out",
+      "label": "Out",
+      "round": "Round 18",
+      "comment": "Not included in 12-man roster (coach's decision)"
     },
     {
       "name": "Mitar Bosnjakovic",
@@ -1074,5 +1101,5 @@
       "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
     }
   ],
-  "updatedAt": "2026-12-18T18:58:35.549Z"
+  "updatedAt": "2026-12-18T23:44:22.646Z"
 }
