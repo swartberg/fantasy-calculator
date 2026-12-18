@@ -996,8 +996,8 @@
       "name": "Kaodirichi Akobundu-Ehiogu",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "out",
-      "label": "Out",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
       "comment": "Didn't travel with the team for Rounds 17-18 after DNP in Rounds 15-16 (coach's decision)"
     },
@@ -1032,8 +1032,8 @@
       "name": "Maodo Lo",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "out",
-      "label": "Out",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 18",
       "comment": "Played in Round 17 after DNP in Round 16 (coach's decision). Will not play in Round 18 (coach's decision)"
     },
@@ -1041,11 +1041,11 @@
       "name": "Deividas Sirvydis",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "ready",
-      "label": "Ready",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 18",
       "comment": "Played in Round 17 after DNP in Rounds 8-16 (coach's decision)"
     }
   ],
-  "updatedAt": "2026-12-17T23:39:50.431Z"
+  "updatedAt": "2026-12-18T05:30:56.901Z"
 }
