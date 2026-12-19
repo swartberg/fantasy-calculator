@@ -777,6 +777,15 @@
       "comment": "Lower back muscle spasm"
     },
     {
+      "name": "Guerschon Yabusele",
+      "teamName": "Panathinaikos",
+      "team": "PAN",
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 19",
+      "comment": "Suffering from left knee bone edema after early exit vs. Bayern, no clear timetable for return"
+    },
+    {
       "name": "Panagiotis Kalaitzakis",
       "teamName": "Panathinaikos",
       "team": "PAN",
@@ -1101,5 +1110,5 @@
       "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
     }
   ],
-  "updatedAt": "2026-12-18T23:44:22.646Z"
+  "updatedAt": "2026-12-19T21:25:53.367Z"
 }
