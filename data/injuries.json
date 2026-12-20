@@ -717,8 +717,8 @@
       "name": "Nigel Hayes-Davis",
       "teamName": "Panathinaikos",
       "team": "PAN",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Round 18 (lower back muscle spasm)"
     },
@@ -726,8 +726,8 @@
       "name": "Guerschon Yabusele",
       "teamName": "Panathinaikos",
       "team": "PAN",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "Suffering from left knee bone edema after early exit vs. Bayern, no clear timetable for return"
     },
@@ -1029,5 +1029,5 @@
       "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
     }
   ],
-  "updatedAt": "2026-12-20T20:08:14.204Z"
+  "updatedAt": "2026-12-20T23:39:08.896Z"
 }
