@@ -459,7 +459,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 19",
-      "comment": "DNP in Rounds 11-18 (calf tear)"
+      "comment": "DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.19)"
     },
     {
       "name": "Tyler Ennis",
@@ -468,7 +468,7 @@
       "status": "out",
       "label": "Out",
       "round": "Round 19",
-      "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.12)"
+      "comment": "Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). DNP in the domestic league (12.19)"
     },
     {
       "name": "Eugene German",
@@ -483,10 +483,10 @@
       "name": "Vasilije Micic",
       "teamName": "Hapoel IBI Tel Aviv",
       "team": "HTA",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 19",
-      "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media."
+      "comment": "DNP in Rounds 16-18 due to conflict with Itoudis, per Israeli media. Played in the domestic league (12.19)"
     },
     {
       "name": "Guy Palatin",
@@ -504,7 +504,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 19",
-      "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.12)"
+      "comment": "DNP in Rounds 7-18 (coach's decision). Played in the domestic league (12.19)"
     },
     {
       "name": "Damion Baugh",
@@ -996,8 +996,8 @@
       "name": "Kaodirichi Akobundu-Ehiogu",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "ready",
-      "label": "Ready",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 19",
       "comment": "DNP in Rounds 15-18 (coach's decision)"
     },
@@ -1009,15 +1009,6 @@
       "label": "Out",
       "round": "Round 19",
       "comment": "Out indefinitely with foot injury"
-    },
-    {
-      "name": "Keenan Evans",
-      "teamName": "Zalgiris Kaunas",
-      "team": "ZAL",
-      "status": "out",
-      "label": "Out",
-      "round": "",
-      "comment": ""
     },
     {
       "name": "Dovydas Giedraitis",
@@ -1032,29 +1023,11 @@
       "name": "Maodo Lo",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "ready",
-      "label": "Ready",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 19",
       "comment": "Played in Round 17 but DNP in Round 18 (coach's decision)"
-    },
-    {
-      "name": "Ąžuolas Tubelis",
-      "teamName": "Zalgiris Kaunas",
-      "team": "ZAL",
-      "status": "out",
-      "label": "Out",
-      "round": "",
-      "comment": ""
-    },
-    {
-      "name": "Nigel Williams-Goss",
-      "teamName": "Zalgiris Kaunas",
-      "team": "ZAL",
-      "status": "out",
-      "label": "Out",
-      "round": "",
-      "comment": ""
     }
   ],
-  "updatedAt": "2026-12-20T14:36:32.187Z"
+  "updatedAt": "2026-12-20T20:08:14.204Z"
 }
