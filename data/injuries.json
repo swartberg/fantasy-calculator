@@ -177,8 +177,8 @@
       "name": "Metecan Birsen",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "Suffered an injury in Round 15, not in 12-man roster in Rounds 16-18. DNP in the domestic league (12.20)"
     },
@@ -187,7 +187,7 @@
       "teamName": "Besiktas Istanbul",
       "team": "BES",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Questionable",
       "round": "Round 19",
       "comment": "Suffered injury in Round 17 and DNP in Round 18. DNP in the domestic league (12.20)"
     },
@@ -213,8 +213,8 @@
       "name": "Berk Ugurlu",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Rounds 11-18 (coach's decision). DNP in the doemstic league (12.20)"
     },
@@ -222,8 +222,8 @@
       "name": "Lonnie Walker IV",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Rounds 17-18 (undisclosed injury). DNP in the domestic league (12.20)"
     },
@@ -232,7 +232,7 @@
       "teamName": "Besiktas Istanbul",
       "team": "BES",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Questionable",
       "round": "Round 19",
       "comment": "DNP in Rounds 17-18 (right ankle injury). DNP in the domestic league (12.20)"
     },
@@ -381,15 +381,6 @@
       "comment": "DNP in Rounds 2-18 (coach's decision)"
     },
     {
-      "name": "Eugene German",
-      "teamName": "FC Bayern Munich",
-      "team": "MUN",
-      "status": "questionable",
-      "label": "Uncertain",
-      "round": "Round 19",
-      "comment": "New signing (12.21)"
-    },
-    {
       "name": "Niels Giffey",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
@@ -469,15 +460,6 @@
       "label": "Out",
       "round": "Round 19",
       "comment": "Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision)"
-    },
-    {
-      "name": "Jared Butler",
-      "teamName": "Hapoel IBI Tel Aviv",
-      "team": "HTA",
-      "status": "questionable",
-      "label": "Uncertain",
-      "round": "Round 19",
-      "comment": "New signing (12.21)"
     },
     {
       "name": "Bruno Caboclo",
@@ -1074,5 +1056,5 @@
       "comment": "Played in Round 17 but DNP in Round 18 (coach's decision). Played in the doemsic league (12.20)"
     }
   ],
-  "updatedAt": "2026-12-21T15:38:24.441Z"
+  "updatedAt": "2026-12-21T23:04:25.493Z"
 }
