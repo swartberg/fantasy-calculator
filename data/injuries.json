@@ -168,8 +168,8 @@
       "name": "Yagiz Aksu",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.20)"
     },
@@ -186,8 +186,8 @@
       "name": "Devon Dotson",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "questionable",
-      "label": "Questionable",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 19",
       "comment": "Suffered injury in Round 17 and DNP in Round 18. DNP in the domestic league (12.20)"
     },
@@ -231,8 +231,8 @@
       "name": "Ante Zizic",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "questionable",
-      "label": "Questionable",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 19",
       "comment": "DNP in Rounds 17-18 (right ankle injury). DNP in the domestic league (12.20)"
     },
@@ -294,17 +294,17 @@
       "name": "Jordan Nwora",
       "teamName": "Crvena zvezda Meridianbet",
       "team": "RED",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 19",
-      "comment": "DNP in Round 18 (undisclosed). DNP in the domestic league (12.20)"
+      "comment": "DNP in Round 18 (toe injury). DNP in the domestic league (12.20)"
     },
     {
       "name": "Semi Ojeleye",
       "teamName": "Crvena zvezda Meridianbet",
       "team": "RED",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 19",
       "comment": "DNP in Rounds 17-18 (undisclosed issue). DNP in the domestic league (12.20)"
     },
@@ -322,7 +322,7 @@
       "teamName": "Dubai Basketball",
       "team": "DUB",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Game-time",
       "round": "Round 19",
       "comment": "Injured in Round 18. DNP in the domestic league (12.20)"
     },
@@ -420,8 +420,8 @@
       "name": "Braxton Key",
       "teamName": "Fenerbahce Beko Istanbul",
       "team": "ULK",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21"
     },
@@ -438,8 +438,8 @@
       "name": "Nicolo Melli",
       "teamName": "Fenerbahce Beko Istanbul",
       "team": "ULK",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21"
     },
@@ -465,8 +465,8 @@
       "name": "Bruno Caboclo",
       "teamName": "Hapoel IBI Tel Aviv",
       "team": "HTA",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Rounds 11-18 (calf tear). DNP in the domestic league (12.19)"
     },
@@ -609,8 +609,8 @@
       "name": "Kamar Baldwin",
       "teamName": "Maccabi Rapyd Tel Aviv",
       "team": "TEL",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 19",
       "comment": "DNP in Round 18 (foot pain). DNP in the domestic league (12.20)"
     },
@@ -649,6 +649,24 @@
       "label": "Out",
       "round": "Round 19",
       "comment": "Will undergo surgery and not expected to return before February (quadriceps tendon partial tear)"
+    },
+    {
+      "name": "Yam Madar",
+      "teamName": "Maccabi Rapyd Tel Aviv",
+      "team": "TEL",
+      "status": "out",
+      "label": "Out",
+      "round": "Round 19",
+      "comment": "Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foo"
+    },
+    {
+      "name": "Roman Sorkin",
+      "teamName": "Maccabi Rapyd Tel Aviv",
+      "team": "TEL",
+      "status": "out",
+      "label": "Out",
+      "round": "Round 19",
+      "comment": "Did not travel with the team to Istanbul for Round 19 (coach's decision)"
     },
     {
       "name": "Daniel Theis",
@@ -804,6 +822,15 @@
       "comment": "Out since Round 14 (fractured right little finger). Expected to return in late January"
     },
     {
+      "name": "Frank Ntilikina",
+      "teamName": "Paris Basketball",
+      "team": "PRS",
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 19",
+      "comment": "Minor hamstring injury. Played only 1:28 in the domestic league over the weekend"
+    },
+    {
       "name": "Maozinha Pereira",
       "teamName": "Paris Basketball",
       "team": "PRS",
@@ -924,8 +951,8 @@
       "name": "Timothe Luwawu-Cabarrot",
       "teamName": "Real Madrid",
       "team": "MAD",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Round 18 (sprained right ankle). DNP in the domestic league (12.20)"
     },
@@ -933,10 +960,19 @@
       "name": "Olivier Sarr",
       "teamName": "Real Madrid",
       "team": "MAD",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "DNP in Rounds 17-18 (foot). DNP in the domestic league (12.20)"
+    },
+    {
+      "name": "Nick Smith Jr.",
+      "teamName": "Real Madrid",
+      "team": "MAD",
+      "status": "ready",
+      "label": "Ready",
+      "round": "Round 19",
+      "comment": "Travels with team for Round 19 after DNP in Round 18 (coach's decision)"
     },
     {
       "name": "Mouhamadou Gueye",
@@ -969,17 +1005,17 @@
       "name": "TJ Shorts II",
       "teamName": "Valencia Basket",
       "team": "PAM",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 19",
-      "comment": "Missed Sunday's ACB League game due to left ankle sprain"
+      "comment": "Missed Sunday's ACB League game due to left ankle sprain. Resumed full team training on Tuesday (12.22)"
     },
     {
       "name": "Derrick Alston Jr.",
       "teamName": "Virtus Bologna",
       "team": "VIR",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
       "comment": "Missed domestic game against Reggio Emilia with a significant right-hand contusion. Day-to-day"
     },
@@ -1056,5 +1092,5 @@
       "comment": "Played in Round 17 but DNP in Round 18 (coach's decision). Played in the doemsic league (12.20)"
     }
   ],
-  "updatedAt": "2026-12-21T23:04:25.493Z"
+  "updatedAt": "2026-12-22T15:55:42.966Z"
 }
