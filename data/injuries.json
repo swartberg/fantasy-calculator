@@ -789,28 +789,28 @@
       "name": "Frank Ntilikina",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "ready",
+      "label": "Ready",
       "round": "Round 19",
-      "comment": "Minor hamstring injury. Played only 1:28 in the domestic league over the weekend"
+      "comment": "Included in 12-man roster despite minor hamstring injury. Played only 1:28 in the domestic league over the weekend"
     },
     {
       "name": "Maozinha Pereira",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
-      "comment": "DNP in Rounds 15-18 (undisclosed). DNP in the domestic league (12.20)"
+      "comment": "Not included in 12-man roster after DNP in Rounds 15-18 (undisclosed). DNP in the domestic league (12.20)"
     },
     {
       "name": "Jared Rhoden",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 19",
-      "comment": "DNP in Rounds 17-18 (undisclosed). DNP in the domestic league (12.20)"
+      "comment": "Not included in 12-man roster after DNP in Rounds 17-18 (undisclosed). DNP in the domestic league (12.20)"
     },
     {
       "name": "T.J. Warren",
@@ -1023,8 +1023,8 @@
       "name": "Kaodirichi Akobundu-Ehiogu",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "out",
-      "label": "Out",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 19",
       "comment": "Not included in 12-man roster after DNP in Rounds 15-18 (coach's decision). Played in the domestic league (12.20)"
     },
@@ -1050,8 +1050,8 @@
       "name": "Saben Lee",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "out",
-      "label": "Out",
+      "status": "questionable",
+      "label": "Uncertain",
       "round": "Round 19",
       "comment": "Not included in 12-man roster (coach's decision)"
     },
@@ -1059,11 +1059,11 @@
       "name": "Maodo Lo",
       "teamName": "Zalgiris Kaunas",
       "team": "ZAL",
-      "status": "ready",
-      "label": "Ready",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 19",
       "comment": "Included in 12-man roster after DNP in Round 18 (coach's decision). Played in the domestic league (12.20)"
     }
   ],
-  "updatedAt": "2026-12-23T19:04:20.565Z"
+  "updatedAt": "2026-12-24T00:27:24.989Z"
 }
