@@ -18,7 +18,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "Included in 12-man roster but DNP in Round 19 after DNP in Rounds 1-18 (coach's decision)"
+      "comment": "Included in 12-man roster but DNP in Round 19 after DNP in Rounds 1-18 (coach's decision). DNP in the domestic league (12.26)"
     },
     {
       "name": "Mike James",
@@ -36,7 +36,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "Included in 12-man roster but DNP in Round 19. DNP in Rounds 1-16 and 18 (coach's decision)"
+      "comment": "Included in 12-man roster but DNP in Round 19. DNP in Rounds 1-16 and 18 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Collin Malcolm",
@@ -54,7 +54,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 1-19 (coach's decision)"
+      "comment": "DNP in Rounds 1-19 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Ercan Osmani",
@@ -63,7 +63,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 15-19 (undisclosed)"
+      "comment": "DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)"
     },
     {
       "name": "Nicola Akele",
@@ -189,7 +189,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 16-19 (undisclosed injury)"
+      "comment": "DNP in Rounds 16-19 (undisclosed injury). Played in the domestic leagua (12.26)"
     },
     {
       "name": "Wenyen Gabriel",
@@ -207,7 +207,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (undisclosed)"
+      "comment": "DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)"
     },
     {
       "name": "Berk Ugurlu",
@@ -216,7 +216,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 11-19 (coach's decision)"
+      "comment": "DNP in Rounds 11-19 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Lonnie Walker IV",
@@ -225,7 +225,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (undisclosed injury)"
+      "comment": "DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26)"
     },
     {
       "name": "Patrick Baldwin Jr.",
@@ -375,19 +375,19 @@
       "name": "Justus Hollatz",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (illness)"
+      "comment": "DNP in Round 19 (illness). Played in the domestic league (12.26)"
     },
     {
       "name": "Johannes Voigtmann",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (undisclosed)"
+      "comment": "DNP in Round 19 (undisclosed). Played in the domestic league (12.26)"
     },
     {
       "name": "Braxton Key",
@@ -405,7 +405,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (injury management)"
+      "comment": "DNP in Round 19 (injury management). DNP in the domestc league (12.26)"
     },
     {
       "name": "Nicolo Melli",
@@ -423,7 +423,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (injury management)"
+      "comment": "DNP in Round 19 (injury management). DNP in the domestic league (12.26)"
     },
     {
       "name": "Oz Blayzer",
@@ -549,7 +549,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (hamstring muscle injury)"
+      "comment": "DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.26)"
     },
     {
       "name": "Mathis Dossou-Yovo",
@@ -576,7 +576,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 10-19 (coach's decision)"
+      "comment": "DNP in Rounds 10-19 (coach's decision). DNP in the domestic eague (12.26)"
     },
     {
       "name": "Shane Hunter",
@@ -591,10 +591,10 @@
       "name": "Gur Lavi",
       "teamName": "Maccabi Rapyd Tel Aviv",
       "team": "TEL",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "Played 6 minutes in Round 19 after DNP in Rounds 17-18 (coach's decision)"
+      "comment": "Played 6 minutes in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Gabriel Lundberg",
@@ -618,10 +618,10 @@
       "name": "Roman Sorkin",
       "teamName": "Maccabi Rapyd Tel Aviv",
       "team": "TEL",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "Did not travel with the team to Istanbul for Round 19 (coach's decision)"
+      "comment": "Did not travel with the team to Istanbul for Round 19 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Daniel Theis",
@@ -774,16 +774,16 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 15-19 (undisclosed)"
+      "comment": "DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)"
     },
     {
       "name": "Jared Rhoden",
       "teamName": "Paris Basketball",
       "team": "PRS",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (undisclosed)"
+      "comment": "DNP in Rounds 17-19 (undisclosed). Played in the domestic league (12.26)"
     },
     {
       "name": "T.J. Warren",
@@ -828,7 +828,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (knee pain)"
+      "comment": "DNP in Round 19 (knee pain). DNP in the domestic league (12.26)"
     },
     {
       "name": "Mario Nakic",
@@ -837,7 +837,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (coach's decision)"
+      "comment": "DNP in Rounds 17-19 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Chris Silva",
@@ -846,7 +846,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (undisclosed)"
+      "comment": "DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)"
     },
     {
       "name": "Nikola Tanaskovic",
@@ -855,7 +855,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 18-19 (coach's decision)"
+      "comment": "DNP in Rounds 18-19 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Luca Vildoza",
@@ -972,7 +972,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (significant right-hand contusion)"
+      "comment": "DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)"
     },
     {
       "name": "Matteo Baiocchi",
@@ -981,7 +981,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 1-19 (coach's decision)"
+      "comment": "DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)"
     },
     {
       "name": "Davide Casarin",
@@ -999,7 +999,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 13-19 (coach's decision)"
+      "comment": "DNP in Rounds 13-19 (coach's decision). Played in the domestic league (12.26)"
     },
     {
       "name": "Kaodirichi Akobundu-Ehiogu",
@@ -1035,7 +1035,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (coach's decision)"
+      "comment": "DNP in Round 19 (coach's decision). Played in te domestic league (12.26)"
     },
     {
       "name": "Maodo Lo",
@@ -1044,8 +1044,8 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "Included in 12-man roster but DNP in Round 19 after DNP in Round 18 (coach's decision)"
+      "comment": "Included in 12-man roster but DNP in Round 19 after DNP in Round 18 (coach's decision). Played in the domestic league (12.26)"
     }
   ],
-  "updatedAt": "2026-12-26T18:55:02.066Z"
+  "updatedAt": "2026-12-27T05:54:11.474Z"
 }
