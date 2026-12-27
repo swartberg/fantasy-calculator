@@ -579,6 +579,15 @@
       "comment": "DNP in Rounds 10-19 (coach's decision). DNP in the domestic eague (12.26)"
     },
     {
+      "name": "Kamar Baldwin",
+      "teamName": "Maccabi Rapyd Tel Aviv",
+      "team": "TEL",
+      "status": "out",
+      "label": "Out",
+      "round": "Round 20",
+      "comment": "Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks"
+    },
+    {
       "name": "Shane Hunter",
       "teamName": "Maccabi Rapyd Tel Aviv",
       "team": "TEL",
@@ -1047,5 +1056,5 @@
       "comment": "Included in 12-man roster but DNP in Round 19 after DNP in Round 18 (coach's decision). Played in the domestic league (12.26)"
     }
   ],
-  "updatedAt": "2026-12-27T05:54:11.474Z"
+  "updatedAt": "2026-12-27T13:29:04.887Z"
 }
