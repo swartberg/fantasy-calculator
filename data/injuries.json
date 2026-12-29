@@ -6,10 +6,10 @@
       "name": "Isaia Cordinier",
       "teamName": "Anadolu Efes Istanbul",
       "team": "IST",
-      "status": "out",
-      "label": "Out",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "Out indefinitely (rehab after surgery)"
+      "comment": "Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)"
     },
     {
       "name": "Ruzgar Fenemen",
@@ -231,10 +231,10 @@
       "name": "Patrick Baldwin Jr.",
       "teamName": "Crvena zvezda Meridianbet",
       "team": "RED",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 20",
-      "comment": "DNP in Rounds 16-19 (coach's decision). Played in the domestic league (12.27)"
+      "comment": "Deregistered from EuroLeague roster (12.28)"
     },
     {
       "name": "Jovan Bikic",
@@ -330,8 +330,8 @@
       "name": "Davion Mintz",
       "teamName": "Dubai Basketball",
       "team": "DUB",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 20",
       "comment": "DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25)"
     },
@@ -339,8 +339,8 @@
       "name": "Klemen Prepelic",
       "teamName": "Dubai Basketball",
       "team": "DUB",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 20",
       "comment": "DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.25)"
     },
@@ -372,13 +372,22 @@
       "comment": "DNP in Rounds 2-19 (coach's decision)"
     },
     {
+      "name": "Eugene German",
+      "teamName": "FC Bayern Munich",
+      "team": "MUN",
+      "status": "expected",
+      "label": "Expected",
+      "round": "Round 19",
+      "comment": "New signing (12.21). Played in the domestice league (12.26-28)"
+    },
+    {
       "name": "Justus Hollatz",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
       "status": "expected",
       "label": "Expected",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (illness). Played in the domestic league (12.26)"
+      "comment": "DNP in Round 19 (illness). Played in the domestic league (12.26-28)"
     },
     {
       "name": "Johannes Voigtmann",
@@ -387,7 +396,7 @@
       "status": "expected",
       "label": "Expected",
       "round": "Round 20",
-      "comment": "DNP in Round 19 (undisclosed). Played in the domestic league (12.26)"
+      "comment": "DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)"
     },
     {
       "name": "Braxton Key",
@@ -567,7 +576,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.26)"
+      "comment": "DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28)"
     },
     {
       "name": "Mathis Dossou-Yovo",
@@ -594,7 +603,7 @@
       "status": "questionable",
       "label": "Uncertain",
       "round": "Round 20",
-      "comment": "DNP in Rounds 10-19 (coach's decision). DNP in the domestic eague (12.26)"
+      "comment": "DNP in Rounds 10-19 (coach's decision). Played in the domestic eague (12.28)"
     },
     {
       "name": "Kamar Baldwin",
@@ -657,7 +666,7 @@
       "status": "out",
       "label": "Out",
       "round": "Round 20",
-      "comment": "Expected to leave Maccabi"
+      "comment": "Deregistered from EuroLeague roster (12.28)"
     },
     {
       "name": "Georgios Bourneles",
@@ -730,6 +739,15 @@
       "label": "Uncertain",
       "round": "Round 20",
       "comment": "DNP in Rounds 1-19 (coach's decision). Played in the domestic league (12.27)"
+    },
+    {
+      "name": "Sylvain Francisco",
+      "teamName": "Panathinaikos",
+      "team": "PAN",
+      "status": "questionable",
+      "label": "Questionable",
+      "round": "Round 20",
+      "comment": "Has not travelled with the team for personal reasons. His flight booked for game day"
     },
     {
       "name": "Nigel Hayes-Davis",
@@ -903,6 +921,15 @@
       "comment": "DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)"
     },
     {
+      "name": "Lamar Stevens",
+      "teamName": "Partizan Mozzart Bet",
+      "team": "PAR",
+      "status": "questionable",
+      "label": "Game-time",
+      "round": "Round 20",
+      "comment": "DNP in the domestic league (knee problems) (12.26)"
+    },
+    {
       "name": "Nikola Tanaskovic",
       "teamName": "Partizan Mozzart Bet",
       "team": "PAR",
@@ -996,8 +1023,8 @@
       "name": "Lucas Mari",
       "teamName": "Valencia Basket",
       "team": "PAM",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 20",
       "comment": "DNP in Rounds 11-19 (coach's decision). DNP in the domestic league (12.27)"
     },
@@ -1110,5 +1137,5 @@
       "comment": "Ruled out for Round 20 (virus). Played in the domestic league (12.26)"
     }
   ],
-  "updatedAt": "2026-12-28T19:09:41.235Z"
+  "updatedAt": "2026-12-29T03:01:12.668Z"
 }
