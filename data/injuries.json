@@ -6,8 +6,8 @@
       "name": "Isaia Cordinier",
       "teamName": "Anadolu Efes Istanbul",
       "team": "IST",
-      "status": "expected",
-      "label": "Expected",
+      "status": "questionable",
+      "label": "Game-time",
       "round": "Round 20",
       "comment": "Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)"
     },
@@ -333,7 +333,7 @@
       "status": "out",
       "label": "Out",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25)"
+      "comment": "Ruled out for Round 20 after DNP in Rounds 17-19 (minor rib injury)"
     },
     {
       "name": "Klemen Prepelic",
@@ -342,16 +342,16 @@
       "status": "out",
       "label": "Out",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.25)"
+      "comment": "Ruled out for Round 20 after DNP in Rounds 17-19 (coach's decision)"
     },
     {
       "name": "McKinley Wright IV",
       "teamName": "Dubai Basketball",
       "team": "DUB",
       "status": "questionable",
-      "label": "Uncertain",
+      "label": "Game-time",
       "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)"
+      "comment": "Traveled with the team for Round 20 after DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)"
     },
     {
       "name": "MarJon Beauchamp",
@@ -370,15 +370,6 @@
       "label": "Uncertain",
       "round": "Round 20",
       "comment": "DNP in Rounds 2-19 (coach's decision)"
-    },
-    {
-      "name": "Eugene German",
-      "teamName": "FC Bayern Munich",
-      "team": "MUN",
-      "status": "expected",
-      "label": "Expected",
-      "round": "Round 19",
-      "comment": "New signing (12.21). Played in the domestice league (12.26-28)"
     },
     {
       "name": "Justus Hollatz",
@@ -402,8 +393,8 @@
       "name": "Braxton Key",
       "teamName": "Fenerbahce Beko Istanbul",
       "team": "ULK",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "questionable",
+      "label": "Game-time",
       "round": "Round 20",
       "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26)"
     },
@@ -411,8 +402,8 @@
       "name": "Shane Larkin",
       "teamName": "Fenerbahce Beko Istanbul",
       "team": "ULK",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "questionable",
+      "label": "Game-time",
       "round": "Round 20",
       "comment": "DNP in Round 19 (injury management). DNP in the domestc league (12.26)"
     },
@@ -423,14 +414,14 @@
       "status": "out",
       "label": "Out",
       "round": "Round 20",
-      "comment": "Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26)"
+      "comment": "Ruled out for Round 20 after DNP in Rounds 13-19 due to a meniscus injury and surgery. Estimated return is Round 21"
     },
     {
       "name": "Sertac Sanli",
       "teamName": "Fenerbahce Beko Istanbul",
       "team": "ULK",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "questionable",
+      "label": "Game-time",
       "round": "Round 20",
       "comment": "DNP in Round 19 (injury management). DNP in the domestic league (12.26)"
     },
@@ -450,16 +441,16 @@
       "status": "out",
       "label": "Out",
       "round": "Round 20",
-      "comment": "Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision)"
+      "comment": "Fully practiced ahead of Round 20, but ruled out for the game vs. Maccabi (hamstring injury)"
     },
     {
       "name": "Jared Butler",
       "teamName": "Hapoel IBI Tel Aviv",
       "team": "HTA",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 19",
-      "comment": "New signing (12.21)"
+      "status": "expected",
+      "label": "Expected",
+      "round": "Round 20",
+      "comment": "Set for his Hapoel debut in Round 20 after DNP in Round 19 (new signing)"
     },
     {
       "name": "Bruno Caboclo",
@@ -483,10 +474,10 @@
       "name": "Vasilije Micic",
       "teamName": "Hapoel IBI Tel Aviv",
       "team": "HTA",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "Missed domestic league game against Galil Elyon (12.25) for personal reasons"
+      "comment": "Expected to return after missing a domestic league game (childbirth)"
     },
     {
       "name": "Guy Palatin",
@@ -504,16 +495,16 @@
       "status": "out",
       "label": "Out",
       "round": "Round 20",
-      "comment": "Part ways with the club for family reasons"
+      "comment": "Parted ways with the club for family reasons"
     },
     {
       "name": "Bar Timor",
       "teamName": "Hapoel IBI Tel Aviv",
       "team": "HTA",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "DNP in Rounds 7-19 (coach's decision). Played in the domestic league (12.25)"
+      "comment": "Expected to be registered for Round 20 after DNP in Rounds 7-19 (coach's decision)"
     },
     {
       "name": "Damion Baugh",
@@ -588,6 +579,15 @@
       "comment": "Injured in Round 17 (calf injury). Out for a month (as of Dec. 17)"
     },
     {
+      "name": "Bodian Massa",
+      "teamName": "LDLC ASVEL Villeurbanne",
+      "team": "ASV",
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 20",
+      "comment": "Suffered an injury in the domestic league on Monday"
+    },
+    {
       "name": "Yves Pons",
       "teamName": "LDLC ASVEL Villeurbanne",
       "team": "ASV",
@@ -645,10 +645,10 @@
       "name": "Yam Madar",
       "teamName": "Maccabi Rapyd Tel Aviv",
       "team": "TEL",
-      "status": "doubtful",
-      "label": "Doubtful",
+      "status": "expected",
+      "label": "Expected",
       "round": "Round 20",
-      "comment": "Suffered ankle injury in the domestic league (12.21). DNP in Round 19 and DNP in the domestic league (12.26)"
+      "comment": "Expected to play in Round 20 despite an ankle injury in the domestic league (12.21) after DNP in Round 19."
     },
     {
       "name": "Roman Sorkin",
@@ -745,9 +745,9 @@
       "teamName": "Panathinaikos",
       "team": "PAN",
       "status": "questionable",
-      "label": "Questionable",
+      "label": "Game-time",
       "round": "Round 20",
-      "comment": "Has not travelled with the team for personal reasons. His flight booked for game day"
+      "comment": "Has not traveled with the team for personal reasons. His flight is booked for game day."
     },
     {
       "name": "Nigel Hayes-Davis",
@@ -771,10 +771,10 @@
       "name": "Panagiotis Kalaitzakis",
       "teamName": "Panathinaikos",
       "team": "PAN",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 20",
-      "comment": "DNP in Rounds 13-19 (coach's decision). Currently has a groin issue"
+      "comment": "Ruled out for Round 20 (groind) after DNP in Rounds 13-19 (coach's decision)"
     },
     {
       "name": "Ioannis Kouzeloglou",
@@ -789,10 +789,10 @@
       "name": "Eleftherios Mantzoukas",
       "teamName": "Panathinaikos",
       "team": "PAN",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "out",
+      "label": "Out",
       "round": "Round 20",
-      "comment": "DNP in Rounds 9-19 (coach's decision). DNP in the domestic league (12.27)"
+      "comment": "Ruled out for Round 20 after DNP in Rounds 9-19 (coach's decision)"
     },
     {
       "name": "Konstantinos Mitoglou",
@@ -801,7 +801,7 @@
       "status": "ready",
       "label": "Ready",
       "round": "Round 20",
-      "comment": "Played for almost 3 minutes in Round 19 after DNP in Rounds 16-18 (hamstring).Played in the domestic league (12.27)"
+      "comment": "Played for 3 minutes in Round 19 after DNP in Rounds 16-18 (hamstring). Played in the domestic league (12.27)"
     },
     {
       "name": "Iason Varvaritis",
@@ -1050,10 +1050,10 @@
       "name": "Jasiel Rivero",
       "teamName": "Valencia Basket",
       "team": "PAM",
-      "status": "questionable",
-      "label": "Uncertain",
+      "status": "doubtful",
+      "label": "Doubtful",
       "round": "Round 20",
-      "comment": "DNP in the domestic league (12.27) due to muscular discomfort in his right leg"
+      "comment": "Doubtful for Round 20, per the team's injury report due to a right leg muscle strain in the domestic league (12.27)"
     },
     {
       "name": "Derrick Alston Jr.",
@@ -1137,5 +1137,5 @@
       "comment": "Ruled out for Round 20 (virus). Played in the domestic league (12.26)"
     }
   ],
-  "updatedAt": "2026-12-29T03:01:12.668Z"
+  "updatedAt": "2026-12-29T12:41:28.906Z"
 }
