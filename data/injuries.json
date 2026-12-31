@@ -8,26 +8,26 @@
       "team": "IST",
       "status": "ready",
       "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20 after being out indefinitely (rehab after surgery)"
+      "round": "Round 21",
+      "comment": "Played 13 minutes in his season debut in Round 20 vs. Barcelona (rehab after knee surgery)"
     },
     {
       "name": "Ruzgar Fenemen",
       "teamName": "Anadolu Efes Istanbul",
       "team": "IST",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 1-20 (coach's decision). DNP in the domestic league (12.26)"
     },
     {
       "name": "Bruno Fernando",
       "teamName": "Anadolu Efes Istanbul",
       "team": "IST",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Undisclosed"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Round 20 (undisclosed)"
     },
     {
       "name": "Mike James",
@@ -44,17 +44,17 @@
       "team": "IST",
       "status": "ready",
       "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20. DNP in Rounds 1-19 (coach's decision)"
+      "round": "Round 21",
+      "comment": "Played 3 minutes in Round 20 after DNP in Rounds 1-16, 19 (coach's decision)"
     },
     {
       "name": "Collin Malcolm",
       "teamName": "Anadolu Efes Istanbul",
       "team": "IST",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20 after hamstring injury in Round 16"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "Was included in 12-man lineup for Round 20 but DNP (hamstring injury in Round 16)"
     },
     {
       "name": "David Mutaf",
@@ -62,35 +62,35 @@
       "team": "IST",
       "status": "ready",
       "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20. DNP in Rounds 1-19 (coach's decision). Played in the domestic league (12.26)"
+      "round": "Round 21",
+      "comment": "Played 4 minutes in Round 20 after DNP in Rounds 1-19 (coach's decision)"
     },
     {
       "name": "Ercan Osmani",
       "teamName": "Anadolu Efes Istanbul",
       "team": "IST",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Ruled out for Round 20 after DNP in Rounds 15-19 (undisclosed)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 15-20 (undisclosed)"
     },
     {
       "name": "Nicola Akele",
       "teamName": "Armani Olimpia Milan",
       "team": "MIL",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 12-19 (coach's decision). Played in the domestic league (12.27)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 12-20 (coach's decision)"
     },
     {
       "name": "Leandro Bolmaro",
       "teamName": "Armani Olimpia Milan",
       "team": "MIL",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Ruled out for Round 20 after being carried off the court in Round 19 after scary fall"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Round 20 after being carried off the court in Round 19 after scary fall"
     },
     {
       "name": "Devin Booker",
@@ -98,25 +98,25 @@
       "team": "MIL",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out for up to three months (11.06)"
     },
     {
       "name": "Diego Flaccadori",
       "teamName": "Armani Olimpia Milan",
       "team": "MIL",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20. DNP in Rounds 2-19 (coach's decision). Played in the domestic league (12.27)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 2-20 (coach's decision)"
     },
     {
       "name": "Marko Guduric",
       "teamName": "Armani Olimpia Milan",
       "team": "MIL",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
       "comment": "Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks)"
     },
     {
@@ -125,26 +125,26 @@
       "team": "MIL",
       "status": "ready",
       "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20. DNP in Rounds 15-19 despite being included on the roster (coach's decision). DNP in the domestic league (12.27)"
+      "round": "Round 21",
+      "comment": "Made EuroLeague debut, played 6 minutes in Round 20 after DNP in Rounds 15-19 despite being included on the roster (coach's decision)"
     },
     {
       "name": "Killian Hayes",
       "teamName": "Barça",
       "team": null,
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Coach's decision"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Round 20 (coach's decision)"
     },
     {
       "name": "Abdu Kone",
       "teamName": "Barça",
       "team": null,
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 18-19 (coach's decision). DNP in the domestic league (12.27)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 18-20 (coach's decision). DNP in the domestic league (12.27)"
     },
     {
       "name": "Yoan Makoundou",
@@ -152,16 +152,16 @@
       "team": null,
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury)"
     },
     {
       "name": "Justin Minaya",
       "teamName": "Barça",
       "team": null,
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
       "comment": "Suffered a right leg soleus injury (12.13), out for three weeks"
     },
     {
@@ -170,35 +170,26 @@
       "team": null,
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22)"
-    },
-    {
-      "name": "Olivier Nkamhoua",
-      "teamName": "Barça",
-      "team": null,
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "DNP in Round 19 (physical discomfort). Played in the domestic league (12.27)"
     },
     {
       "name": "Juan Nunez",
       "teamName": "Barça",
       "team": null,
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.27)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 17-20 (coach's decision). DNP in the domestic league (12.27)"
     },
     {
       "name": "Yagiz Aksu",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 1-19 (coach's decision)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 1-20 (coach's decision)"
     },
     {
       "name": "Metecan Birsen",
@@ -206,8 +197,8 @@
       "team": "BES",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not re"
+      "round": "Round 21",
+      "comment": "Out indefinitely with ankle ligament injury after DNP in Rounds 16-20 (12.28)"
     },
     {
       "name": "Wenyen Gabriel",
@@ -222,28 +213,19 @@
       "name": "Mady Sissoko",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Round 19 (undisclosed)"
     },
     {
       "name": "Berk Ugurlu",
       "teamName": "Besiktas Istanbul",
       "team": "BES",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 11-19 (coach's decision). Played in the domestic league (12.26)"
-    },
-    {
-      "name": "Lonnie Walker IV",
-      "teamName": "Besiktas Istanbul",
-      "team": "BES",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup after DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 11-20 (coach's decision)"
     },
     {
       "name": "Patrick Baldwin Jr.",
@@ -251,7 +233,7 @@
       "team": "RED",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Deregistered from EuroLeague roster (12.28), expected to be loaned to ASVEL"
     },
     {
@@ -260,7 +242,7 @@
       "team": "RED",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely, as he's not included in official Euroleague roster"
     },
     {
@@ -269,16 +251,16 @@
       "team": "RED",
       "status": "ready",
       "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20. DNP in Rounds 1-17 and 19 (coach's decision). DNP in the domestic league (12.27)"
+      "round": "Round 21",
+      "comment": "Played 7 seconds in Round 20 after DNP in Rounds 1-17 and 19 (coach's decision)"
     },
     {
       "name": "Nikola Djurisic",
       "teamName": "Crvena zvezda Meridianbet",
       "team": "RED",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
       "comment": "Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2."
     },
     {
@@ -287,7 +269,7 @@
       "team": "RED",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely, as he's not included in official Euroleague roster"
     },
     {
@@ -296,7 +278,7 @@
       "team": "RED",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely after undergoing ankle surgery on Nov. 10"
     },
     {
@@ -305,17 +287,17 @@
       "team": "RED",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely, as he's not included in official Euroleague roster"
     },
     {
       "name": "Jordan Nwora",
       "teamName": "Crvena zvezda Meridianbet",
       "team": "RED",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 18-20 (toe injury)"
     },
     {
       "name": "Ognjen Simjanovski",
@@ -323,7 +305,7 @@
       "team": "RED",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely, as he's not included in official Euroleague roster"
     },
     {
@@ -368,44 +350,35 @@
       "team": "MUN",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely after thumb surgery (12.03)"
     },
     {
       "name": "Kilian Fischer",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 2-19 (coach's decision)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 2-20 (coach's decision)"
     },
     {
-      "name": "Eugene German",
+      "name": "Niels Giffey",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 19",
-      "comment": "New signing (12.21). Played in the domestic league (12.26-28)"
-    },
-    {
-      "name": "Justus Hollatz",
-      "teamName": "FC Bayern Munich",
-      "team": "MUN",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "DNP in Round 19 (illness). Played in the domestic league (12.26-28)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "Was included in 12-man roster but DNP in Round 20 (coach's decision)"
     },
     {
       "name": "Johannes Voigtmann",
       "teamName": "FC Bayern Munich",
       "team": "MUN",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 19-20 (coach's decision)"
     },
     {
       "name": "Braxton Key",
@@ -546,10 +519,10 @@
       "name": "Juhann Begarin",
       "teamName": "LDLC ASVEL Villeurbanne",
       "team": "ASV",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 17-20 (hamstring muscle injury)"
     },
     {
       "name": "Mathis Dossou-Yovo",
@@ -557,17 +530,17 @@
       "team": "ASV",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Injured in Round 17 (calf injury). Out for a month (as of Dec. 17)"
     },
     {
       "name": "Bodian Massa",
       "teamName": "LDLC ASVEL Villeurbanne",
       "team": "ASV",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Suffered an injury in the domestic league on Monday"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Round 20 after suffering an injury in the domestic league"
     },
     {
       "name": "Yves Pons",
@@ -575,17 +548,8 @@
       "team": "ASV",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Expected to miss at least two months with severe left ankle sprain as of 12.20"
-    },
-    {
-      "name": "Lorenz Sanz",
-      "teamName": "LDLC ASVEL Villeurbanne",
-      "team": "ASV",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20. DNP in Rounds 10-19 (coach's decision). Played in the domesticleaguee (12.28)"
     },
     {
       "name": "Kamar Baldwin",
@@ -654,46 +618,46 @@
       "name": "Georgios Bourneles",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 1-20 (coach's decision)"
     },
     {
       "name": "Tyler Dorsey",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Didn't travel for Round 20 after DNP in Rounds 13-19 (suspension, coach's decision)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 13-20 (suspension, coach's decision)"
     },
     {
       "name": "Bryant Dunston",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Not registered for Round 20 (coach's decision), missed domestic game (12.27)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Round 20 (coach's decision)"
     },
     {
       "name": "Antonios Karagiannidis",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 1-20 (coach's decision)"
     },
     {
       "name": "Jordan Loyd",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas"
+      "status": "expected",
+      "label": "Expected",
+      "round": "Round 21",
+      "comment": "DNP in Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas"
     },
     {
       "name": "Jean Montero",
@@ -701,26 +665,26 @@
       "team": "OLY",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Underwent a left knee meniscus injury, expected to be sidelined until the end of April."
     },
     {
       "name": "Kostas Papanikolaou",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 18-20 (illness, tested positive for COVID-19)"
     },
     {
       "name": "George Papas",
       "teamName": "Olympiacos",
       "team": "OLY",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 1-20 (coach's decision)"
     },
     {
       "name": "Nigel Hayes-Davis",
@@ -791,7 +755,7 @@
       "team": "PRS",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out indefinitely, as he's not included in official Euroleague roster"
     },
     {
@@ -800,35 +764,8 @@
       "team": "PRS",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out since Round 14 (fractured right little finger). Expected to return in late January"
-    },
-    {
-      "name": "Nadir Hifi",
-      "teamName": "Paris Basketball",
-      "team": "PRS",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "Rested against Saint-Quentin (12.26)"
-    },
-    {
-      "name": "Maozinha Pereira",
-      "teamName": "Paris Basketball",
-      "team": "PRS",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 15-19 (undisclosed). Played in the domestic league (12.26)"
-    },
-    {
-      "name": "Jared Rhoden",
-      "teamName": "Paris Basketball",
-      "team": "PRS",
-      "status": "ready",
-      "label": "Ready",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 17-19 (undisclosed). Played in the domestic league (12.26)"
     },
     {
       "name": "Mitar Bosnjakovic",
@@ -980,17 +917,17 @@
       "team": "VIR",
       "status": "ready",
       "label": "Ready",
-      "round": "Round 20",
-      "comment": "Included in 12-man lineup for Round 20 after DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)"
+      "round": "Round 21",
+      "comment": "Played 8 minutes in Round 20 after DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)"
     },
     {
       "name": "Matteo Baiocchi",
       "teamName": "Virtus Bologna",
       "team": "VIR",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)"
+      "status": "doubtful",
+      "label": "Doubtful",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 1-20 (coach's decision). DNP in the domestic league (12.26)"
     },
     {
       "name": "Davide Casarin",
@@ -998,17 +935,17 @@
       "team": "VIR",
       "status": "out",
       "label": "Out",
-      "round": "Round 20",
+      "round": "Round 21",
       "comment": "Out for eight weeks and at least until Round 21 (bone bruise, 11.09)"
     },
     {
       "name": "Francesco Ferrari",
       "teamName": "Virtus Bologna",
       "team": "VIR",
-      "status": "out",
-      "label": "Out",
-      "round": "Round 20",
-      "comment": "DNP in Rounds 13-19 (coach's decision). Played in the domestic league (12.26)"
+      "status": "questionable",
+      "label": "Uncertain",
+      "round": "Round 21",
+      "comment": "DNP in Rounds 13-20 (coach's decision)"
     },
     {
       "name": "Kaodirichi Akobundu-Ehiogu",
@@ -1056,5 +993,5 @@
       "comment": "Ruled out for Round 20 (virus). Played in the domestic league (12.26)"
     }
   ],
-  "updatedAt": "2026-12-31T01:05:50.712Z"
+  "updatedAt": "2026-12-31T09:30:57.609Z"
 }
